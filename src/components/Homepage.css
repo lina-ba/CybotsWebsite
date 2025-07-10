@@ -1,0 +1,131 @@
+#homepage{
+  background-image: url('/background.png');
+  background-size: cover;      /* Cover full area */
+  background-position: center; /* Center the image */
+  width: 100vw;
+  height: 100vh; 
+  position: relative;  /* allows children to be absolutely positioned */
+overflow: hidden;
+   
+}
+.section{
+  min-height: 100vh;
+}
+
+.wave {
+  position: absolute;
+  top: 130px;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+  pointer-events: none;  
+}
+
+.wave img {
+  width: 100%;
+  height: auto;
+  display: block;
+ 
+}
+
+.content{
+  position: relative;
+  display:flex;
+  z-index:2;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding:150px;
+  text-shadow: 2px 1px 2px rgba(213, 202, 202, 0.693);
+
+}
+span{
+  color:#F9D533;
+ 
+}
+
+
+#text {
+    text-align: center;         /* Optional: center the third paragraph too */
+    font-size: 16px;            /* Optional: adjust font size */
+    padding: 10px;
+    margin-top:0;
+     
+ }
+h1{
+  font-family: 'Lato', sans-serif;
+  text-align: center;/* Add this to center text */
+  font-weight:400 ;
+}
+ 
+@media (max-width: 768px) {
+  #cybots {
+    margin-bottom:20px;
+  }
+  #future {
+    white-space:nowrap;
+    margin-top:0; 
+     
+  }
+  h1{ 
+  font-size: 40px;
+   }
+   #text {
+    margin-left: 10px;
+    margin-right: 10px;
+   }
+}
+
+@media (min-width:1024px){
+   #cybots {
+    margin-bottom:35px;
+  }
+  #future {
+    /* white-space:nowrap; */
+    margin-top:0;     
+    margin-bottom: 8px;    
+  }
+  h1{ 
+  font-size: 60px;
+   }
+   #text{
+    font-size:20px;
+    margin-left: 270px;
+    margin-right:270px;
+    white-space: normal;
+    font-weight:300 ;
+    margin-top:5px;
+    margin-bottom:40px ;
+    
+   }
+   span{
+     margin-left: 22px;
+   }
+   button{
+    /* border-bottom: 2px solid rgba(0, 0, 0, 0.207); */
+    width:230px;
+    height:50px;
+    display: flex;
+    align-items: center;     /* vertical centering */
+    justify-content: center; /* horizontal centering */       
+    padding: 0 20px;         /* horizontal padding */
+    font-size: 22px;
+   }
+  .wave {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+  pointer-events: none;  
+}
+
+  
+}
+button{
+  margin-top:15px;
+  background-color: #f9d533d6;
+}
+
+
+ 

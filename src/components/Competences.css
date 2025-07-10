@@ -1,0 +1,25 @@
+#competence{
+  background-image: url('/competences.png');
+  background-size: cover;      /* Cover full area */
+  background-position: center; /* Center the image */
+  width: 100vw;
+  min-height: 100vh;
+  position: relative;  /* allows children to be absolutely positioned */
+  z-index: 1; 
+}
+ 
+.text{
+  display:flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content: center; 
+  padding: 150px;
+  white-space: nowrap;
+ 
+}
+
+ 
+
+
+
+ 

@@ -1,0 +1,108 @@
+#contact{
+  background-image: url('/contact.png');
+  background-size: cover;      /* Cover full area */
+  background-position: center; /* Center the image */
+  width: 100vw;
+  min-height: 100vh; 
+  position: relative;  /* allows children to be absolutely positioned */
+  z-index: 1; 
+  padding-bottom:300px;
+}
+.textC{
+  display:flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content: center; 
+   padding: 150px;
+   white-space: nowrap;
+   
+}
+#contact{
+  position:relative;
+}
+.container{
+  display:flex;
+  align-items:flex-start;
+  justify-content: space-between;
+   padding: 40px 80px;
+   gap: 40px;
+}
+.box{ 
+  background-color: #F9D533;  
+  color: white; 
+  border-radius: 15px;        
+  box-shadow: 0 4px 8px rgba(227, 223, 223, 0.24);  
+  flex:1;
+
+}
+.alignedBoxes input, .inputs input, .inputs textarea{
+  flex:1;
+  background-color: transparent;
+  border:none;
+  border-bottom:2px solid #F9D533;
+   color: white;
+  padding: 10px 5px;
+  outline:none;
+}
+/* .footer{
+  position: absolute;
+  bottom:100%;
+  border: 2px solid blue;
+  width:100%
+} */
+@media( max-width:768px){
+  .box{
+     
+      width: 250px;
+      height: 350px;             
+      padding: 30px;            
+      position:absolute;
+      top:350px  
+  }
+  .alignedBoxes{
+    display: flex;
+    gap:20px
+  }
+  input{
+    width:100px;
+  }
+  .inputs{
+    max-width:50%;
+    align-self: flex-start; 
+    margin-left:200px;
+    position: absolute;
+    left:30%;
+  }
+}
+@media(min-width:1024px){
+  .box{
+      width: 50px;
+      height: 350px;             
+      padding: 30px;            
+      position:absolute;
+      top:350px ;
+      max-width:100%;
+      width: 300px;
+      height: 450px;
+      
+  }
+  .box p{
+    padding:5px;
+    font-size: 18px;
+  }
+  .alignedBoxes{
+    display: flex;
+  }
+  input{
+    width:100px;
+  }
+   .inputs{
+    max-width:50%;
+    align-self: flex-start; 
+    margin-left:200px;
+    position: absolute;
+    left:30%;
+  }
+}
+
+
