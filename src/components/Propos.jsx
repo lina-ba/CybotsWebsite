@@ -12,7 +12,7 @@ function Propos() {
                     Avec notre expertise en MERN Stack, intelligence artificielle et blockchain, nous créons des solutions sur mesure qui répondent aux défis technologiques les plus complexes.
                   </p>
                </div>
-              <img src="logo.png" alt="" />
+              <img id="logoPropos" src="logo.png" alt="" />
               </div>
             <div className="block2">
               <div className="text2">

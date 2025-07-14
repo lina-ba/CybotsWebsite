@@ -20,19 +20,33 @@ function Contact() {
             </div>
             <div className="inputs">
               <div className='alignedBoxes'>
-                <label htmlFor="">Prénom</label><br />
-                <input type="text" />
-                <label htmlFor="">Nom</label><br />
-                <input type="text" /></div>
-                <div className='alignedBoxes'>
-                <label htmlFor="">Email</label>
-                <input type="text" />
-                <label htmlFor="">Sujet</label>
-                <input type="text" />
+                <div>
+                  <label htmlFor="">Prénom</label>
+                  <input type="text" />
+                </div>
+                <div> 
+                  <label htmlFor="">Nom</label>
+                  <input type="text" />
+                </div>
+      
+
               </div>
-              <label htmlFor="">Message</label>
-              <textarea  placeholder='Écrivez votre message' type="text" />
-              <button>Envoyer le message</button>
+
+                <div className='alignedBoxes'>
+                 <div>
+                    <label htmlFor="">Email</label>
+                    <input type="text" />
+                 </div>
+                 <div>
+                    <label htmlFor="">Sujet</label>
+                    <input type="text" />
+                 </div>
+              </div>
+              <div>
+                  <label htmlFor="">Message</label>
+                  <textarea  placeholder='Écrivez votre message' type="text" />
+              </div>
+              <button id="msg">Envoyer le message</button>
             </div>
       </div>
       {/* <div className='footer'>
