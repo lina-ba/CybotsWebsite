@@ -1,5 +1,5 @@
 import React from 'react'
-import './Contact.css'
+import '../cssFiles/Contact.css'
 function Contact() {
   return (
     <div className='section' id="contact">
