@@ -1,5 +1,5 @@
 import React from 'react'
-import './Propos.css'
+import '../cssFiles/Propos.css'
 function Propos() {
   return (
       <div className=" section white-section lightSection" id="propos"> 

@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react'
-import './Competences.css'
+import '../cssFiles/Competences.css'
 // import { useNavigate } from 'react-router-dom';
 
 // import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';

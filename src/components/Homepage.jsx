@@ -1,5 +1,5 @@
 import React from 'react'
-import './Homepage.css'
+import '../cssFiles/Homepage.css'
 function Homepage() {
   return (
     <div className="section" id='homepage'>

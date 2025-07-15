@@ -160,8 +160,7 @@
   }
   .inputs input,
   .inputs textarea {
-    background-color: transparent;
-    border: none;
+   border: none;
     border-bottom: 2px solid #F9D533;
     color: white;
     padding: 10px 5px;

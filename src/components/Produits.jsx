@@ -1,8 +1,8 @@
 import React from 'react'
-import './Produits.css'
+import '../cssFiles/Produits.css'
 function Produits () {
   return (
-     <div className="section white-section-produits lightSection" id="produits" >
+     <div className="section white-section-produits lightSection"  id="produits" >
         <div className='produits'>
            <div className='textP'>
             <h2>Nos produits</h2>

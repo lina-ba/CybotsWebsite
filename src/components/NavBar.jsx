@@ -1,5 +1,5 @@
 import React,{ useEffect, useState } from 'react'
-import './NavBar.css'
+import '../cssFiles/NavBar.css'
 function NavBar() {
   const [lightMode,setLightMode]= useState(false);
   const [activeSection,setActiveSection]=useState('');
