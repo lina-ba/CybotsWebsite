@@ -1,0 +1,8 @@
+#footer{
+  
+  width: 100vw;
+  min-height: 20vh; 
+  position: relative;  /* allows children to be absolutely positioned */
+  z-index: 1; 
+  padding-bottom:300px;
+}

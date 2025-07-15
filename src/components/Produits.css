@@ -1,0 +1,16 @@
+.white-section-produits{
+  background-image: url('/produits.png');
+  background-size: cover;      /* Cover full area */
+  background-position: center; /* Center the image */
+  width: 100vw;
+  min-height: 100vh;
+}
+ 
+.textP{
+  display:flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content: center; 
+  padding: 150px;
+  color: black;
+}
