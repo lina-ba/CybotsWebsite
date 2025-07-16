@@ -1,11 +1,72 @@
-#footer{
-  
-  width: 100vw;
-  min-height: 20vh; 
-  position: relative;  /* allows children to be absolutely positioned */
-  z-index: 1; 
-  padding-bottom:300px;
+#footer {
+  background-color: rgba(69, 67, 67, 0.979);
+  padding: 2.5rem 1.25rem; /* 40px 20px */
 }
-/* p{
-  font-size:1rem;
-} */
+
+#footer footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1.25rem; /* 20px */
+}
+
+/* Logo styling */
+#footer #logo {
+  width: 7.5rem; /* 120px */
+  height: auto;
+}
+
+/* Description block */
+#footer .Desc {
+  flex: 1;
+  min-width: 12.5rem; /* 200px */
+}
+
+/* Paragraph styling */
+#footer p {
+  font-size: 1rem; /* 16px */
+}
+
+/* Horizontal line styling */
+#footer hr {
+  margin-top: 1.875rem; /* 30px */
+  border: none;
+  border-top: 1px solid #ccc;
+  width: 100%;
+}
+
+/* ====== MEDIA QUERIES ====== */
+
+/* Tablet */
+@media (max-width: 48rem) { /* 768px */
+  #footer footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #footer .Desc {
+    min-width: unset;
+    width: 100%;
+  }
+
+  #footer #logo {
+    margin-bottom: 1.25rem; /* 20px */
+  }
+}
+
+/* Mobile */
+@media (max-width: 30rem) { /* 480px */
+  #footer {
+    padding: 1.25rem 0.9375rem; /* 20px 15px */
+  }
+
+  #footer p {
+    font-size: 0.9rem;
+  }
+
+  #footer #logo {
+    width: 6.25rem; /* 100px */
+  }
+}
