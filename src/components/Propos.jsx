@@ -16,8 +16,8 @@ function Propos() {
               </div>
             <div className="block2">
               <div className="text2">
-              <h2 id="valeurs">Nos valeurs</h2>
-               <p>Les principes qui guident notre approche technologique</p>
+                  <h2 id="valeurs" >Nos valeurs</h2>
+                  <p>Les principes qui guident notre approche technologique</p>
                </div>
                <div className="borders">
                     <div className="border">

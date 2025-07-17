@@ -1,72 +1,74 @@
-#footer {
-  background-color: rgba(69, 67, 67, 0.979);
-  padding: 2.5rem 1.25rem; /* 40px 20px */
+ #footer {
+  background-image: url('/footer.png');
+  background-size: cover;
+  background-position: center;
+  width: 100vw;
+  min-height: 30vh;
+  padding-bottom: 3.125rem;
 }
 
-#footer footer {
+#logo{
+   width: 15rem;
+   height:15rem;
+}
+.highContainer , .lowContainer {
+  display:flex; 
+  justify-content: space-around; 
+  
+  
+}
+.lowContainer{
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top:0.0625rem solid #ccc;
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
   flex-wrap: wrap;
-  gap: 1.25rem; /* 20px */
+  
 }
 
-/* Logo styling */
-#footer #logo {
-  width: 7.5rem; /* 120px */
-  height: auto;
+.Desc{
+  width:30%;
+   min-width: 200px; 
+}
+.Desc p{
+   margin: 0;
+   font-size: 1rem;
+}
+#navg{
+  margin-left: 5vw
+}
+.lowContainer p {
+  padding-left: 2rem;
+  padding-right: 2rem;
+  font-size: 1.1rem;
+  color:#ffffff85;
+ 
+}
+.writing{
+  display: flex;
+  gap:3rem;
+  
+}
+#p1{
+  padding-right: 2rem;
 }
 
-/* Description block */
-#footer .Desc {
-  flex: 1;
-  min-width: 12.5rem; /* 200px */
-}
-
-/* Paragraph styling */
-#footer p {
-  font-size: 1rem; /* 16px */
-}
-
-/* Horizontal line styling */
-#footer hr {
-  margin-top: 1.875rem; /* 30px */
-  border: none;
-  border-top: 1px solid #ccc;
-  width: 100%;
-}
-
-/* ====== MEDIA QUERIES ====== */
-
-/* Tablet */
-@media (max-width: 48rem) { /* 768px */
-  #footer footer {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+@media (max-width:900px){
+  #footer p{
+    color:red;
   }
-
-  #footer .Desc {
-    min-width: unset;
-    width: 100%;
+  
+ 
+ .Desc p{
+   margin: 0;
+   font-size: 0.8rem;
   }
-
-  #footer #logo {
-    margin-bottom: 1.25rem; /* 20px */
+  .Desc h2{
+    padding-top:3rem ;
+   font-size: 0.8rem;
   }
-}
+ 
 
-/* Mobile */
-@media (max-width: 30rem) { /* 480px */
-  #footer {
-    padding: 1.25rem 0.9375rem; /* 20px 15px */
-  }
-
-  #footer p {
-    font-size: 0.9rem;
-  }
-
-  #footer #logo {
-    width: 6.25rem; /* 100px */
-  }
+ 
 }
