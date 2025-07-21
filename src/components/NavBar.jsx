@@ -36,17 +36,20 @@ useEffect(() => {
     
   
   return (
-     <div className={`navbar ${lightMode ? 'light' : ''}`}>
-        <img className='logo' src={lightMode ? "darkLog.png":"LogoWhite.png"} alt="" />
-        <div className="menu">
-            <p className={activeSection === 'homepage'? 'active':''}>Acceuil</p>  
-            <p className={activeSection === 'propos'? 'active':''}>À propos</p>   
-            <p className={activeSection === 'competence'? 'active':''}>Compétences</p>
-            <p className={activeSection === 'produits'? 'active':''}>Produit</p> 
-            <p className={activeSection === 'contact'? 'active':''}>Contact </p>
-        </div>
-         
-    </div>
+      <div className={`navbar ${lightMode ? 'light' : ''}`}>
+          <img className='logo' src={lightMode ? "darkLog.png":"LogoWhite.png"} alt="" />
+          <div className="hamburger" id="hamburger">
+            ☰
+          </div>
+          <div className="menu">
+              <p className={activeSection === 'homepage'? 'active':''}>Acceuil</p>  
+              <p className={activeSection === 'propos'? 'active':''}>À propos</p>   
+              <p className={activeSection === 'competence'? 'active':''}>Compétences</p>
+              <p className={activeSection === 'produits'? 'active':''}>Produit</p> 
+              <p className={activeSection === 'contact'? 'active':''}>Contact </p>
+          </div>
+      </div>   
+ 
   )
 }
 

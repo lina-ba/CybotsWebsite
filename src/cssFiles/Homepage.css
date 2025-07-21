@@ -1,132 +1,276 @@
-#homepage{
+#homepage {
   background-image: url('/background.png');
-  background-size: cover;      /* Cover full area */
-  background-position: center; /* Center the image */
+  background-size: cover;
+  background-position: center;
   width: 100vw;
-  height: 100vh; 
-  position: relative;  /* allows children to be absolutely positioned */
-overflow: hidden;
-   
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
 }
-.section{
+
+.section {
   min-height: 100vh;
 }
 
 .wave {
   position: absolute;
-  top: 130px;
+  top: 0;  
   left: 0;
   width: 100%;
   z-index: 1;
-  pointer-events: none;  
+  
 }
 
-#waveImg{
+#waveImg {
   width: 100%;
   height: auto;
   display: block;
- 
 }
 
-.content{
+.content {
   position: relative;
-  display:flex;
-  z-index:2;
+  display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding:150px;
-  text-shadow: 2px 1px 2px rgba(213, 202, 202, 0.693);
-
-}
-span{
-  color:#F9D533;
- 
+  z-index: 2;
+  padding: 10% 5%; 
+  text-shadow: 0.125rem 0.0625rem 0.125rem rgba(213, 202, 202, 0.693);
 }
 
+h1 {
+  font-family: 'Lato', sans-serif;
+  text-align: center;
+  font-weight: 400;
+  font-size: 3.75rem; 
+}
+
+span {
+  color: #F9D533;
+  margin-left:  4%;;  
+}
+ #cybots {
+    margin-bottom: 1.25rem;  
+  }
+#future {
+  margin-top: 0;
+  margin-bottom:2.5%;  
+  white-space: nowrap;
+  margin-top: 0;
+}
 
 #text {
-    text-align: center;         /* Optional: center the third paragraph too */
-    font-size: 16px;            /* Optional: adjust font size */
-    padding: 10px;
-    margin-top:0;
-     
- }
-h1{
-  font-family: 'Lato', sans-serif;
-  text-align: center;/* Add this to center text */
-  font-weight:400 ;
-}
- 
-@media (max-width: 768px) {
-  #cybots {
-    margin-bottom:20px;
-  }
-  #future {
-    white-space:nowrap;
-    margin-top:0; 
-     
-  }
-  h1{ 
-  font-size: 40px;
-   }
-   #text {
-    margin-left: 10px;
-    margin-right: 10px;
-   }
+  text-align: center;
+  font-size: 125%;  
+  font-weight: 300;
+  padding: 0.625rem;  
+  margin: 0.3125rem 16.875rem 2.5rem;  
+  white-space: normal;
 }
 
-@media (min-width:1024px){
-   #cybots {
-    margin-bottom:35px;
-  }
-  #future {
-    /* white-space:nowrap; */
-    margin-top:0;     
-    margin-bottom: 8px;    
-  }
-  h1{ 
-  font-size: 60px;
-   }
-   #text{
-    font-size:20px;
-    margin-left: 270px;
-    margin-right:270px;
-    white-space: normal;
-    font-weight:300 ;
-    margin-top:5px;
-    margin-bottom:40px ;
-    
-   }
-   span{
-     margin-left: 22px;
-   }
-   #dec{
-    /* border-bottom: 2px solid rgba(0, 0, 0, 0.207); */
-    width:230px;
-    height:50px;
-    display: flex;
-    align-items: center;    
-    justify-content: center; /* horizontal centering */       
-    padding: 0 20px;         /* horizontal padding */
-    font-size: 22px;
-    
-   }
-  .wave {
-  position: absolute;
-  top: 60px;
-  left: 0;
-  width: 100%;
-  z-index: 1;
-  pointer-events: none;  
-}
-
-  
-}
-#dec{
-  margin-top:15px;
+#decbtn {
+  width: 14.375rem;  
+  height: 3.125rem;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.25rem;  
+  font-size: 1.375rem;  
+  margin-top: 0.9375rem;  
   background-color: #f9d533d6;
 }
+  .containerH{
+   padding-top: 2rem;
+   padding-left: 8rem;
+   padding-right: 8rem;
+  }
+
+/* working on only the width  */
+/* media queries starts from here */ 
+@media (min-width: 9.312rem) and (max-width: 17.79rem) {
+ .containerH{
+     padding-top: 10rem;
+    color:rgb(0, 109, 128);
+  } 
+ #future {
+  white-space: wrap;
+ 
+  }
+  h1 {
+    font-size: 1rem; 
+  }
+
+  #text {
+    font-size: 0.8rem;
+    margin-left: 0.625rem;  
+    margin-right: 0.625rem;
+  }
+  .wave {
+     
+     top: 13rem;  
+     
+
+  }
+  #decbtn{
+    width: 6.375rem;  
+    height: 2.125rem;  
+    font-size: 0.7rem;  
+  }  
+
+}
+@media (min-width: 17.8rem) and (max-width: 26.624rem) {
+.containerH{
+       padding-top: 7rem;
+    color:blue;
+  } 
+
+  h1 {
+    font-size: 1.3rem; 
+  }
+
+  #text {
+    font-size: 0.8rem;
+    margin-left: 0.625rem;  
+    margin-right: 0.625rem;
+  }
+  .wave {
+      
+     top: 11rem;  
+      
+
+  }
+  #decbtn{
+    width: 9.375rem;  
+    height: 2.125rem;  
+    font-size: 0.8rem;  
+  }
+}
+
+@media (min-width: 26.625rem) and (max-width: 32.59rem) {
+  .containerH{
+     color:purple
+    
+  } 
+ 
+  h1 {
+    font-size: 2rem; 
+  }
+
+  #text {
+    font-size: 1rem;
+    margin-left: 0.625rem;  
+    margin-right: 0.625rem;
+  }
+  .wave {
+     
+     top: 9rem;  
+    
+
+  }
+  #decbtn{
+    width: 11.375rem;  
+    height: 2.125rem;  
+    font-size: 1rem;  
+  }
+}
+
+ 
+ 
+@media (min-width:32.6rem) and (max-width: 38.5rem )  { 
+.containerH{
+   
+    color:brown;
+  }  
+ 
+
+  h1 {
+    font-size: 2.5rem; 
+  }
+
+  #text {
+    font-size: 1.25rem;
+    margin-left: 0.625rem;  
+    margin-right: 0.625rem;
+  }
+  .wave {
+    
+     top: 8rem;  
+ 
+
+  }
+    #decbtn{
+    width: 12.375rem;  
+    height: 3.125rem;  
+    font-size: 1.2rem;  
+  }
+}
+@media (min-width: 38.5rem ) and (max-width: 47.99rem) {
+  .containerH{
+    color:pink;
+  }  
+ 
+
+  h1 {
+    font-size: 2.7rem; 
+  }
+
+  #text {
+    font-size: 1.25rem;
+    margin-left: 0.625rem;  
+    margin-right: 0.625rem;
+  }
+  .wave {
+     
+     top: 6rem;  
+     
+
+  }
+}
+/* ========== TABLET ========== */ 
+@media (min-width: 48rem) and (max-width: 64rem){ 
+  
+   h1 {
+    font-size: 3rem; 
+  }
+
+  #text {
+    font-size: 1.25rem;
+    margin-left: 0.625rem;  
+    margin-right: 0.625rem;
+  }
+  .wave {
+     top: 5rem;  
+  }
+} 
+
 
 
  
+
+
+/* working on   height   */
+
+ 
+/* @media  ((min-height: 50.75rem) and (max-height: 58.25rem)) {
+  .containerH{
+   padding-right: 2rem;
+  }  
+  h1 {
+    font-size: 1.5rem; 
+  
+  }
+  #cybots{
+      margin-bottom: 2rem;
+  }
+
+  #text {
+    font-size: 1rem;
+    margin-left: 0.525rem;  
+    margin-right: 0.525rem;
+  }
+  .wave {
+     top: 12rem;  
+  }
+} */
+/* working on the width and height   */
+   

@@ -1,52 +1,86 @@
 import React from 'react'
 import '../cssFiles/Contact.css'
+import { TfiEmail } from "react-icons/tfi";
+import { BsTelephoneInbound } from "react-icons/bs";
+import { CiLinkedin } from "react-icons/ci";
+import { CiLocationOn } from "react-icons/ci";
+import '../App.css'
 function Contact() {
   return (
     <div className='section' id="contact">
+    
         <div className='textC'>
           <h2>Contactez-nous</h2>
           <p>Prêt à transformer vos idées en solutions technologiques innovantes ?  </p>
-        </div>
+        </div> 
+
         <div className='container'>
             <div className='box'>
-              <p>Information de contact</p>
-              <p>Email </p>
-              <p>contact@cybots.com</p>
-              <p>Telephone</p>
-              <p>Linkedin</p>
-              <p>linkedin.com/company/cybots</p>
-              <p>Localisation</p>
-              <p>Hammam sousse,sousse</p>
+              <h2 style={{ textAlign: "center", fontWeight: '400', fontSize:'2rem' }}>Information de contact</h2>
+              
+                <div className="contact-item">
+                  <TfiEmail className="iconB"/>
+                  <div className='text-group'>
+                    <p  id="E" style={{ fontSize:'1.7rem' }}>Email </p>
+                    <p style={{ fontSize:'1.2rem' }}>contact@cybots.com</p>
+                  </div>
+                </div>
+                 <br /> 
+                <div className="contact-item">
+                  <BsTelephoneInbound className="iconB"/>
+                  <div className='text-group'>
+                    <p id="T"  style={{ fontSize:'1.7rem' }}>Telephone </p>
+                    <p style={{ fontSize:'1.2rem',paddingRight:"2rem" }}>23232323</p>
+                  </div>
+                </div>
+                 <br />
+
+                <div className="contact-item">
+                  <CiLinkedin className="icon"/>
+                  <div className='text-group'>
+                    <p id="L" style={{ fontSize:'1.7rem' }}>Linkedin</p>
+                    <p style={{ fontSize:'1.2rem' }}>linkedin.com/company/cybots</p>
+                  </div>
+                </div>
+                 <br />
+                
+                <div className="contact-item">
+                  <CiLocationOn className="icon"/>
+                  <div className='text-group'>
+                    <p id="Lo" style={{ fontSize:'1.7rem' }}>Localisation</p>
+                    <p style={{ fontSize:'1.2rem', paddingRight:'1rem' }}>Hammam sousse,sousse</p>
+                  </div>
+              </div>
+        
             </div>
+
             <div className="inputs">
-              <div className='alignedBoxes'>
-                <div>
-                  <label htmlFor="">Prénom</label>
-                  <input type="text" />
-                </div>
-                <div> 
-                  <label htmlFor="">Nom</label>
-                  <input type="text" />
-                </div>
-      
-
-              </div>
-
                 <div className='alignedBoxes'>
-                 <div>
-                    <label htmlFor="">Email</label>
+                  <div>
+                    <label htmlFor="">Prénom</label>
                     <input type="text" />
-                 </div>
-                 <div>
-                    <label htmlFor="">Sujet</label>
+                  </div>
+                  <div> 
+                    <label htmlFor="">Nom</label>
                     <input type="text" />
-                 </div>
-              </div>
-              <div>
-                  <label htmlFor="">Message</label>
-                  <textarea  placeholder='Écrivez votre message' type="text" />
-              </div>
-              <button id="msg">Envoyer le message</button>
+                  </div>
+                </div>
+
+                  <div className='alignedBoxes'>
+                    <div>
+                        <label htmlFor="">Email</label>
+                        <input type="text" />
+                    </div>
+                    <div>
+                        <label htmlFor="">Sujet</label>
+                        <input type="text" />
+                    </div>
+                </div>
+                <div>
+                    <label htmlFor="">Message</label><br />
+                    <textarea  placeholder='Écrivez votre message' type="text" />
+                </div>
+                <button id="msgbtn">Envoyer le message</button>
             </div>
       </div>
       {/* <div className='footer'>
