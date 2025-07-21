@@ -24,6 +24,7 @@
   justify-content:center;
   scroll-behavior: smooth;
 }
+
 .scroll-container{
   display:flex;
   gap: 50px;
