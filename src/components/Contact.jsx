@@ -22,7 +22,7 @@ function Contact() {
                   <TfiEmail className="iconB"/>
                   <div className='text-group'>
                     <p  id="E" style={{ fontSize:'1.7rem' }}>Email </p>
-                    <p style={{ fontSize:'1.2rem' }}>contact@cybots.com</p>
+                    <p  id="cont" style={{ fontSize:'1.2rem' }}>contact@cybots.com</p>
                   </div>
                 </div>
                  <br /> 
@@ -30,16 +30,17 @@ function Contact() {
                   <BsTelephoneInbound className="iconB"/>
                   <div className='text-group'>
                     <p id="T"  style={{ fontSize:'1.7rem' }}>Telephone </p>
-                    <p style={{ fontSize:'1.2rem',paddingRight:"2rem" }}>23232323</p>
+                    <p id="telph" style={{ fontSize:'1.2rem',paddingRight:"2rem" }}>23232323</p>
                   </div>
                 </div>
                  <br />
+ 
 
                 <div className="contact-item">
-                  <CiLinkedin className="icon"/>
+                  <CiLinkedin className="iconB"/>
                   <div className='text-group'>
                     <p id="L" style={{ fontSize:'1.7rem' }}>Linkedin</p>
-                    <p style={{ fontSize:'1.2rem' }}>linkedin.com/company/cybots</p>
+                    <p  id="link" style={{ fontSize:'1.2rem' }}>linkedin.com/company /cybots</p>
                   </div>
                 </div>
                  <br />
@@ -48,7 +49,7 @@ function Contact() {
                   <CiLocationOn className="icon"/>
                   <div className='text-group'>
                     <p id="Lo" style={{ fontSize:'1.7rem' }}>Localisation</p>
-                    <p style={{ fontSize:'1.2rem', paddingRight:'1rem' }}>Hammam sousse,sousse</p>
+                    <p   style={{ fontSize:'1.2rem', paddingRight:'1rem' }}>Hammam sousse,sousse</p>
                   </div>
               </div>
         
@@ -58,22 +59,22 @@ function Contact() {
                 <div className='alignedBoxes'>
                   <div>
                     <label htmlFor="">Prénom</label>
-                    <input type="text" />
+                    <input type="text" placeholder='Votre prénom' />
                   </div>
                   <div> 
                     <label htmlFor="">Nom</label>
-                    <input type="text" />
+                    <input type="text" placeholder='Votre nom'/>
                   </div>
                 </div>
 
                   <div className='alignedBoxes'>
                     <div>
                         <label htmlFor="">Email</label>
-                        <input type="text" />
+                        <input type="email"  placeholder='Votre email'/>
                     </div>
                     <div>
                         <label htmlFor="">Sujet</label>
-                        <input type="text" />
+                        <input type="text" placeholder='Le sujet ' />
                     </div>
                 </div>
                 <div>

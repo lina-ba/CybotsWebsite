@@ -89,7 +89,7 @@ span {
 /* media queries starts from here */ 
 @media (min-width: 9.312rem) and (max-width: 17.79rem) {
  .containerH{
-     padding-top: 10rem;
+    padding-top: 10rem;
     color:rgb(0, 109, 128);
   } 
  #future {
@@ -120,8 +120,9 @@ span {
 }
 @media (min-width: 17.8rem) and (max-width: 26.624rem) {
 .containerH{
-       padding-top: 7rem;
+    padding-top: 7rem;
     color:blue;
+
   } 
 
   h1 {
@@ -129,15 +130,13 @@ span {
   }
 
   #text {
-    font-size: 0.8rem;
-    margin-left: 0.625rem;  
-    margin-right: 0.625rem;
+    font-size: 1rem;
+    margin-left: 0.525rem;  
+    margin-right: 0.525rem;
+    width:100%;
   }
-  .wave {
-      
+  .wave { 
      top: 11rem;  
-      
-
   }
   #decbtn{
     width: 9.375rem;  
@@ -248,29 +247,5 @@ span {
  
 
 
-/* working on   height   */
-
  
-/* @media  ((min-height: 50.75rem) and (max-height: 58.25rem)) {
-  .containerH{
-   padding-right: 2rem;
-  }  
-  h1 {
-    font-size: 1.5rem; 
-  
-  }
-  #cybots{
-      margin-bottom: 2rem;
-  }
-
-  #text {
-    font-size: 1rem;
-    margin-left: 0.525rem;  
-    margin-right: 0.525rem;
-  }
-  .wave {
-     top: 12rem;  
-  }
-} */
-/* working on the width and height   */
    
