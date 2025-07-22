@@ -6,11 +6,12 @@ import Homepage from './components/Homepage'
 import Propos from './components/Propos'
 import NavBar from './components/NavBar'
 import Competences from './components/Competences'
-// import WebDev from './components/WebDev';
+
 import  Produits from './components/Produits'
 import  Contact from './components/Contact'
 import  Footer from './components/Footer'
-// import WebDev from './pages/WebDev'
+// import  Verif from './pages/Verif'
+ 
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
       <Produits/>
       <Contact/>
       <Footer/>
+      {/* <Verif/> */}
       {/* <BrowserRouter>
         <Routes>
           <Route index element={<WebDev/>}></Route>

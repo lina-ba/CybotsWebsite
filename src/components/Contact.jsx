@@ -83,9 +83,7 @@ function Contact() {
                 <button id="msgbtn">Envoyer le message</button>
             </div>
       </div>
-      {/* <div className='footer'>
-
-      </div> */}
+     
     </div>
   )
 }
