@@ -1,15 +1,17 @@
-.navbar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 10;
-  padding: 0;
-  background-color: rgba(184, 28, 28, 0);
-  height: 4.0625rem;
-  display: flex;
-  align-items: flex-start;
-  transition: all 0.3s ease;
+ 
+.navbar{
+    position:fixed;
+     
+    top:0;
+    left:0;
+    width:100%;
+    z-index:10;
+    padding:0;
+    background-color:rgba(184, 28, 28, 0);
+    height:65px;
+    display: flex;
+    align-items: flex-start; /* Align children to top */
+    transition: all 0.3s ease;
 }
 
 .logo {

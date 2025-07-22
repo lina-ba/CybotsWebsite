@@ -25,10 +25,11 @@
   scroll-behavior: smooth;
 }
 
-.scroll-container {
-  display: flex;
-  gap: 3.125rem;
-  padding: 1.25rem;
+ 
+.scroll-container{
+  display:flex;
+  gap: 50px;
+  padding:20px;
 }
 
 .scroll-item {
