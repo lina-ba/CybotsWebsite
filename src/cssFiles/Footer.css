@@ -8,67 +8,65 @@
 }
 
 #logo{
-   width: 15rem;
-   height:15rem;
+   width: 7rem;
+   height:10rem;
+   margin-right:5rem;
 }
-.highContainer , .lowContainer {
-  display:flex; 
-  justify-content: space-around; 
-  
-  
-}
-.lowContainer{
-  margin-top: 1rem;
-  padding-top: 1rem;
-  border-top:0.0625rem solid #ccc;
+.highContainer{
   display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
 }
 
+#cybotDesc{
+  width:60%;
+
+}
 .Desc{
   width:30%;
-   min-width: 200px; 
+  min-width: 200px; 
 }
 .Desc p{
-   margin: 0;
+   line-height: 1rem;
    font-size: 1rem;
 }
-#navg{
-  margin-left: 5vw
-}
-.lowContainer p {
+.lowContainer{
+  padding-top: 1rem;
+  border-top:0.0625rem solid #ccc;
   padding-left: 2rem;
   padding-right: 2rem;
-  font-size: 1.1rem;
+}
+
+.lowContainer p {
+  font-size: 1rem;
   color:#ffffff85;
- 
-}
-.writing{
-  display: flex;
-  gap:3rem;
-  
-}
-#p1{
-  padding-right: 2rem;
-}
-
-@media (max-width:900px){
-  #footer p{
-    color:red;
-  }
-  
- 
- .Desc p{
-   margin: 0;
-   font-size: 0.8rem;
-  }
-  .Desc h2{
-    padding-top:3rem ;
-   font-size: 0.8rem;
-  }
+} 
  
 
- 
+@media (min-width:768px){
+  
+  .highContainer{
+    display: flex;
+    flex-direction: row;
+   
+  }
+  #logo{
+     padding-left: 3rem;
+  }
+  #navg h2{
+    margin-top: 4rem;
+  }
+  /* low container */
+  .lowContainer{
+    display: flex;
+     
+  }
+  .writing{
+    display: flex;
+    gap:2rem;
+    margin-left:28rem;
+  }
 }
