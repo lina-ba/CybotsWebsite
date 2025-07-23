@@ -6,7 +6,8 @@
   min-height: 100vh;
   position: relative;
   z-index: 1;
-  padding-bottom: 8.75rem;
+  padding-bottom: 4.75rem;
+
 }
 
 .textC {
@@ -14,9 +15,15 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding-top: 9.375rem;
+  padding-top: 5.375rem;
   padding-bottom: 1.375rem;
   white-space: nowrap;
+}
+.textC p{
+  white-space: wrap;
+  padding-left: 2rem;
+  padding-right: 2rem;
+
 }
 
 #contact {
@@ -49,7 +56,7 @@
   border: none;
   border-bottom: 0.125rem solid #F9D533;
   color: white;
-  padding: 0.625rem 0.3125rem;
+  padding: 0.625rem 0.125rem;
   outline: none;
 }
 .icon{
@@ -71,8 +78,61 @@
   line-height:1.2;
 }
 
+
+
+
+@media (max-width: 500px) {
+  .box {
+    width: 90%;                  /* Make the box full width */
+    padding: 1.5rem;             /* Give enough inner spacing */
+    text-align: left;
+  }
+
+  .contact-item {
+    flex-direction: column;      /* Stack icon and text */
+    align-items: flex-start;     /* Align text left */
+    gap: 0.5rem;                 /* Reduce gap between icon and text */
+    margin-left: 0;
+    padding-left: 1rem;
+    
+  }
+
+  .icon,
+  .iconB {
+    font-size: 2rem;             /* Prevent them from shrinking too much */
+  }
+
+  .text-group p{
+    white-space: wrap;
+    
+  }
+
+  .text-group #E,
+  .text-group #T,
+  .text-group #L,
+  .text-group #Lo {
+    padding-right: 0;           /* Remove forced padding */
+  }
+
+  .inputs {
+    width: 90%;
+    padding: 0;
+  }
+
+  .inputs input,
+  .inputs textarea {
+    width: 100%;
+  }
+
+  #msgbtn {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+ 
+ 
 /* small screen */
-@media (max-width: 768px) {
+@media   (max-width: 1024px) {
   .alignedBoxes {
     display: flex;
     flex-direction: column;
@@ -187,7 +247,7 @@
   .alignedBoxes {
     display: flex;
     justify-content: space-between;
-    gap: 0 ;
+    gap: 0rem;
   }
 
   .alignedBoxes > div {
@@ -201,7 +261,7 @@
     color: white;
   }
  .inputs textarea {
-  width:80%;
+  width:90%;
   border-bottom: 0.025rem solid  #f9d533fe;
  }
 
@@ -212,7 +272,7 @@
     color: white;
     padding: 0.625rem 0.3125rem;
     outline: none;
-    width: 60%;
+    width: 75%;
   }
 
   #msgbtn {
@@ -227,5 +287,6 @@
     margin-left: 2%;
   }
 }
+
 
 
