@@ -64,8 +64,9 @@ span {
   font-size: 125%;  
   font-weight: 300;
   padding: 0.625rem;  
-  margin: 0.3125rem 16.875rem 2.5rem;  
+  margin: 0.125rem 16.875rem 2.5rem;  
   white-space: normal;
+  
 }
 
 #decbtn {
@@ -102,8 +103,10 @@ span {
 
   #text {
     font-size: 0.8rem;
-    margin-left: 0.625rem;  
-    margin-right: 0.625rem;
+    margin-left: 0 ;  
+    margin-right: 0  ;
+    width:90vw;
+   
   }
   .wave {
      
@@ -131,9 +134,9 @@ span {
 
   #text {
     font-size: 1rem;
-    margin-left: 0.525rem;  
-    margin-right: 0.525rem;
-    width:100%;
+    width:90vw;
+ 
+
   }
   .wave { 
      top: 11rem;  
@@ -157,8 +160,7 @@ span {
 
   #text {
     font-size: 1rem;
-    margin-left: 0.625rem;  
-    margin-right: 0.625rem;
+    width:90vw;
   }
   .wave {
      
@@ -190,6 +192,7 @@ span {
     font-size: 1.25rem;
     margin-left: 0.625rem;  
     margin-right: 0.625rem;
+    width:90vw;
   }
   .wave {
     
@@ -216,6 +219,7 @@ span {
   #text {
     font-size: 1.25rem;
     margin-left: 0.625rem;  
+    width:90vw;
     margin-right: 0.625rem;
   }
   .wave {
@@ -236,6 +240,7 @@ span {
     font-size: 1.25rem;
     margin-left: 0.625rem;  
     margin-right: 0.625rem;
+    width:90vw;
   }
   .wave {
      top: 5rem;  
