@@ -62,7 +62,7 @@
 }
 
 .lowContainer p {
-  font-size: 1rem;
+  font-size: 0.8rem;
   color:#ffffff85;
 } 
 
@@ -70,43 +70,30 @@
   #navg {
     line-height: 1.2rem;
     padding-top: 1rem;
-     
+    
   }
  
 }
- 
-/* 
- @media (max-width:768px){
-  
-  .highContainer{
+
+@media (max-width:768px){
+  .highContainer,  .lowContainer{
+    display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+      padding-left: 0rem;
+  }
+  .Desc{
     text-align: center;
-    row-gap: 1rem; 
-   
   }
-  #logo{
-    margin-right: 0;
-    margin-bottom: 1rem;
-  }
-    .Desc {
-    width: 80%;  
-  }
-   #cybotDesc {
-    width: 100%;
-  }
-  low container 
-
-  .lowContainer {
-    flex-direction: column;
-    text-align: center;
-    padding-left: 1rem;
-    padding-right: 1rem;
-  }
-
-  .writing {
-    margin-left: 0;
-    gap: 1rem;
-    flex-direction: column;
-  }
-}  */
+  #cybotDesc{
+      width:100%;
+   }
+   .lowContainer{
+     white-space: nowrap;
+     padding: 1rem;
+   }
+ 
+}
+ 
+ 

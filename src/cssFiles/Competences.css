@@ -140,6 +140,9 @@
     width: 4rem;           /* smaller but still visible */
     height: 4rem;
   }
+  .scroll-container {
+    gap: 0;
+   }
 
   #Title {
     font-size: 1.1rem;     /* smaller text but readable */
@@ -159,4 +162,13 @@
 
 }
 
+@media (min-width: 1500px) {
+  #competence {
+      padding-bottom: 0rem;
+  }
+  .scroller-wrapper{
+    padding-top: 2rem;
+  }
 
+
+}

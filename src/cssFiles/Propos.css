@@ -63,6 +63,7 @@
   border-radius: 1.25rem;
   padding: 4.75rem 1.5625rem 1.25rem;
   box-sizing: border-box;
+  box-shadow: 10px 4px rgba(189, 189, 189, 0.347) ;
 }
 
 .border img {
@@ -213,12 +214,14 @@
     max-width: 100%;
     margin-bottom: 0rem;
     font-size: 1rem;
+    text-align: center;
+ 
   }
 
   .block1 img {
     max-width: 100%;
     width:12rem;
-    padding-left: 3%;
+    padding-left: 6rem;
    
   }
 
@@ -226,7 +229,7 @@
     font-size: smaller;
   }
   .text2 p{
-     padding-left: 2rem;
+     padding-left: 1rem;
   }
   .borders{
     display: flex;
@@ -235,4 +238,40 @@
  
 
 }
+/* controlling the logo    */
+@media (max-width: 460px) {
+ .block1 img {
+    padding-left: 5rem;
+   
+  }
+}
+@media (max-width: 420px) {
+ .block1 img {
+    padding-left: 4rem;
+  }
+}
+@media (max-width: 400px) {
+ .block1 img {
+    padding-left: 2.5rem;
+   
+  }
+}
+@media (max-width: 370px) {
+ .block1 img {
+    padding-left: 2rem;
+   
+  }
+}
  
+@media (max-width: 335px) {
+ .block1 img {
+    padding-left: 1rem;
+   
+  }
+}
+@media (max-width: 300px) {
+ .block1 img {
+    padding-left: 0rem;
+   
+  }
+}

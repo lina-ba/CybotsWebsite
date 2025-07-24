@@ -227,7 +227,7 @@
     max-width:30rem ;
     height: 30rem;
     padding: 1.875rem;
-    background-color: #f9d533;
+    background-color:#f9d533d6;
     color: white;
     border-radius: 0.9375rem;
     box-shadow: 0 0.25rem 0.5rem rgba(227, 223, 223, 0.24);
@@ -262,7 +262,7 @@
   }
  .inputs textarea {
   width:90%;
-  border-bottom: 0.025rem solid  #f9d533fe;
+  border-bottom: 0.025rem solid  #f9d533d6;
  }
 
   .inputs input
@@ -279,7 +279,7 @@
     margin-top: 1.85rem;
     width: 15.625rem;
     padding: 0.625rem;
-    background-color: #f9d533;
+    background-color:#f9d533d6;
     border: none;
     color: white;
     border-radius: 0.3125rem;

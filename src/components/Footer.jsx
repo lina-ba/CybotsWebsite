@@ -5,8 +5,7 @@ function Footer () {
   return (
      < footer className="section" id="footer" >
         <div className='highContainer'>
-          <div>
-            <img id='logo' src="grayLogo.png" alt="" /></div>
+            <img id='logo' src="grayLogo.png" alt="" /> 
             <div className="Desc cybot">
               <h2>CYBOTS</h2>
               <p id="cybotDesc">Solutions technologiques innovantes combinant IA, blockchain et développement web moderne pour transformer votre business.</p>
