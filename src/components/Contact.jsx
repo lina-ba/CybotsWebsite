@@ -19,7 +19,8 @@ function Contact() {
               <h2 style={{ textAlign: "center", fontWeight: '400', fontSize:'2rem' }}>Information de contact</h2>
               
                 <div className="contact-item">
-                  <TfiEmail className="iconB"/>
+                  <img className="icons" src="email.png" alt="" />
+                  {/* <TfiEmail className="iconB"/> */}
                   <div className='text-group'>
                     <p  id="E" style={{ fontSize:'1.7rem' }}>Email </p>
                     <p  id="cont" style={{ fontSize:'1.2rem' }}>contact@cybots.com</p>
@@ -27,27 +28,31 @@ function Contact() {
                 </div>
                  <br /> 
                 <div className="contact-item">
-                  <BsTelephoneInbound className="iconB"/>
+                  {/* <BsTelephoneInbound className="iconB"/> */}
+                  <img className='icons2' src="phone.png" alt="" />
                   <div className='text-group'>
                     <p id="T"  style={{ fontSize:'1.7rem' }}>Telephone </p>
-                    <p id="telph" style={{ fontSize:'1.2rem',paddingRight:"2rem" }}>23232323</p>
+                    <p id="telph" style={{ fontSize:'1.2rem'  }}>23232323</p>
                   </div>
                 </div>
                  <br />
  
 
                 <div className="contact-item">
-                  <CiLinkedin className="iconB"/>
+                  {/* <CiLinkedin className="iconB"/> */}
+                  <img className="icons2" src="linkedin.png" alt="" />
                   <div className='text-group'>
                     <p id="L" style={{ fontSize:'1.7rem' }}>Linkedin</p>
-                    <p  id="link" style={{ fontSize:'1.2rem' }}>linkedin.com/company /cybots</p>
+                    <p  id="link" style={{ fontSize:'1.2rem' }}>linkedin.com/company/cybots</p>
                   </div>
                 </div>
                  <br />
                 
                 <div className="contact-item">
-                  <CiLocationOn className="icon"/>
-                  <div className='text-group'>
+                  {/* <CiLocationOn className="icon"/> */}
+                  <img className='icons2' src="localisation.png" alt="" />
+                  <div className='text-group'> 
+                   
                     <p id="Lo" style={{ fontSize:'1.7rem' }}>Localisation</p>
                     <p   style={{ fontSize:'1.2rem', paddingRight:'1rem' }}>Hammam sousse,sousse</p>
                   </div>

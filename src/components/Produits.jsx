@@ -19,7 +19,14 @@ function Produits () {
   //   wrapper.addEventListener("scroll",handleScroll);
   //   return()=> wrapper.removeEventListener('scroll', handleScroll);
   // },[]);
-
+    const wrapperRef = useRef(null);
+  
+// useEffect(() => {
+//   const wrapper = wrapperRef.current;
+//   if (wrapper && wrapper.children.length > 0) {
+//     wrapper.scrollTo({ left: 0, behavior: 'smooth' });
+//   }
+// }, []);
 
   return (
      <div className="section white-section-produits lightSection"  id="produits" >

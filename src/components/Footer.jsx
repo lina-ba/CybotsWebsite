@@ -11,12 +11,12 @@ function Footer () {
               <p id="cybotDesc">Solutions technologiques innovantes combinant IA, blockchain et développement web moderne pour transformer votre business.</p>
             </div>
             <div className="Desc" id="navg">
-              <h2 >Navigation</h2>
-              <p>Acceuil</p>
-              <p>À propos</p>
-              <p>Compétences</p>
-              <p>Produit</p>
-              <p>Contact</p>
+                <h2 >Navigation</h2>
+                <p>Acceuil</p>
+                <p>À propos</p>
+                <p>Compétences</p>
+                <p>Produit</p>
+                <p>Contact</p>
             </div>
             <div className="Desc" id="serv">
                 <h2>Services</h2>

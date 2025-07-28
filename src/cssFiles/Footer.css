@@ -30,7 +30,7 @@
 #cybotDesc{
   width:70%;
 }
- 
+
 
 .Desc{
   flex: 1 0 auto;        
@@ -81,7 +81,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-      padding-left: 0rem;
+    padding-left: 0rem;
   }
   .Desc{
     text-align: center;
@@ -94,6 +94,60 @@
      padding: 1rem;
    }
  
+}
+@media (min-width:885px) and (max-width:885px){
+  
+   #navg{
+     padding-bottom: 1.8rem;
+   }
+}
+@media (max-width:1040px){
+  
+   #navg{
+     margin-bottom: 1rem;
+   }
+}
+@media (max-width:1180px){
+  
+  .cybot{
+    padding-bottom: 2.3rem;
+
+  }
+  
+}
+@media (max-width:1250px){
+  
+  .cybot{
+    padding-top: 1rem;
+
+  }
+  
+}
+@media (min-width:1400px){
+  
+    #navg{
+    margin-left:7rem;
+   }
+  
+}
+@media (min-width:1600px){
+  #footer{
+    padding-left: 3rem;
+  }
+ 
+   .writing{
+    padding-right: 8rem;
+   }
+   
+   #navg{
+    margin-left:7rem;
+   }
+ 
+  .cybot{
+    padding-bottom: 1.2rem;
+
+  }
+
 }
  
  

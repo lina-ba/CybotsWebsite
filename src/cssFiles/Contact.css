@@ -17,7 +17,8 @@
   justify-content: center;
   padding-top: 5.375rem;
   padding-bottom: 1.375rem;
-  white-space: nowrap;
+  /* white-space: nowrap; */
+  text-align: center;
 }
 .textC p{
   white-space: wrap;
@@ -43,7 +44,7 @@
   color: white;
   border-radius: 0.9375rem;
   box-shadow: 0 0.25rem 0.5rem rgba(227, 223, 223, 0.24);
-  flex: 1;
+  /* flex: 1; */
 
 
 }
@@ -59,27 +60,36 @@
   padding: 0.625rem 0.125rem;
   outline: none;
 }
-.icon{
+/* .icon{
   color:black;
   font-size: 2.5rem;  
 }
 .iconB{
   color:black;
   font-size: 2rem;  
-}
+} */
 .contact-item{
   display:flex;
   align-items:center;
   gap:2rem;
-  margin-left: 2rem;
+  /* margin-left: 2rem; */
 }
 .text-group p{
   margin:0;
   line-height:1.2;
 }
+.icons{
+  width:3.3rem;
+  height:3.3rem;
+  padding-left: 0.8rem;
+}
+.icons2{
+  width:3rem;
+  height:3rem;
+  padding-left: 1rem;
+}
 
-
-
+ 
 
 @media (max-width: 500px) {
   .box {
@@ -96,14 +106,14 @@
     padding-left: 1rem;
     
   }
-
-  .icon,
+/* Prevent them from shrinking too much */
+  /* .icon,
   .iconB {
-    font-size: 2rem;             /* Prevent them from shrinking too much */
-  }
+    font-size: 2rem;             
+  } */
 
   .text-group p{
-    white-space: wrap;
+    white-space: normal;
     
   }
 
@@ -112,6 +122,10 @@
   .text-group #L,
   .text-group #Lo {
     padding-right: 0;           /* Remove forced padding */
+  }
+  #telph{
+    padding-right: 2rem;
+
   }
 
   .inputs {
@@ -128,6 +142,8 @@
     width: 100%;
     font-size: 1rem;
   }
+  
+
 }
  
  
@@ -137,9 +153,11 @@
     display: flex;
     flex-direction: column;
     gap: 0.625rem;
+   
   }
-  .text-group p{
+  .box .text-group p{
     font-size:1.1rem;
+    white-space: normal;
   }
   .text-group #E {
     padding-right:7rem;   
@@ -149,6 +167,11 @@
   }
   .text-group #Lo {
     padding-right:5rem;   
+  }
+  .text-group #telph{
+   padding-right: 2rem;
+  
+
   }
   input {
     width: 6.25rem;
@@ -167,9 +190,10 @@
     max-width: 25rem;
     height: auto;
     padding: 1rem;
-    text-align: center;
-    
+    text-align: center; 
+    padding-bottom: 3rem;
   }
+ 
 
   .inputs {
     position: static;

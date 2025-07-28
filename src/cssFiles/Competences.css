@@ -8,6 +8,12 @@
   z-index: 1;
   padding-bottom: 1rem;
 }
+.scroll-container {
+  display: flex;
+  gap: 50px;  
+  padding: 20px;
+ 
+}
 
 .text {
   display: flex;
@@ -123,7 +129,7 @@
 
 @media (max-width: 768px) {
   .scroller {
-    max-width: 100vw;      /* full viewport width */
+    max-width: 100vw;       
     height: auto;          /* let height fit content */
     padding: 1rem 0;
   }
@@ -137,7 +143,7 @@
   }
 
   #webImg {
-    width: 4rem;           /* smaller but still visible */
+    width: 4rem;            
     height: 4rem;
   }
   .scroll-container {
@@ -145,7 +151,7 @@
    }
 
   #Title {
-    font-size: 1.1rem;     /* smaller text but readable */
+    font-size: 1.1rem;     
     margin-top: 0.3rem;
   }
 
@@ -157,15 +163,13 @@
     padding: 1rem;
   }
   .scroller-wrapper {
-    margin-right: 1rem; /* or whatever space you want */
+    margin-right: 1rem; 
   }
 
 }
 
 @media (min-width: 1500px) {
-  #competence {
-      padding-bottom: 0rem;
-  }
+ 
   .scroller-wrapper{
     padding-top: 2rem;
   }
