@@ -8,6 +8,12 @@
   z-index: 1;
   padding-bottom: 1rem;
 }
+.scroll-container {
+  display: flex;
+  gap: 50px;  
+  padding: 20px;
+ 
+}
 
 .text {
   display: flex;
@@ -126,8 +132,10 @@
 
 @media (max-width: 768px) {
   .scroller {
-    max-width: 100vw;     
-    height: auto;         
+ 
+    max-width: 100vw;       
+    height: auto;          /* let height fit content */
+ 
     padding: 1rem 0;
     scroll-padding-left: 1rem;
   }
@@ -143,12 +151,19 @@
   }
 
   #webImg {
-    width: 4rem;           
+ 
+    width: 4rem;            
+ 
     height: 4rem;
   }
+  .scroll-container {
+    gap: 0;
+   }
 
   #Title {
-    font-size: 1.1rem;      
+ 
+    font-size: 1.1rem;     
+ 
     margin-top: 0.3rem;
   }
 
@@ -163,9 +178,18 @@
     padding-left: 1rem; 
   }
   .scroller-wrapper {
-    margin-right: 1rem;  
+ 
+    margin-right: 1rem; 
+ 
   }
 
 }
 
+@media (min-width: 1500px) {
+ 
+  .scroller-wrapper{
+    padding-top: 2rem;
+  }
 
+
+}

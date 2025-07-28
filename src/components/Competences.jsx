@@ -8,90 +8,93 @@ function Competences() {
   const originalItems = useRef([]);
 
   useEffect(() => {
-    const scroller = scrollerRef.current;
-    const container = containerRef.current;
+  const scroller = scrollerRef.current;
+  const container = containerRef.current;
 
-    if (!scroller || !container) return;
+  if (!scroller || !container) return;
 
-    // Track only original items before cloning
-    originalItems.current = Array.from(container.children);
+  originalItems.current = Array.from(container.children).filter(
+    item => !item.classList.contains('clone')
+  );
 
-    // Duplicate items for infinite scroll effect
-    originalItems.current.forEach(item => {
-      const clone = item.cloneNode(true);
-      clone.classList.add('clone');
-      container.appendChild(clone);
-    });
+  // Clone items both before and after original list
+  originalItems.current.forEach(item => {
+    const cloneAfter = item.cloneNode(true);
+    cloneAfter.classList.add('clone');
+    container.appendChild(cloneAfter);
 
-    const allScrollItems = container.querySelectorAll('.scroll-item');
+    const cloneBefore = item.cloneNode(true);
+    cloneBefore.classList.add('clone');
+    container.insertBefore(cloneBefore, container.firstChild);
+  });
 
-    function updateActiveCard() {
-      const centerX = scroller.offsetWidth / 2;
-      let closest = null;
-      let minDistance = Infinity;
+   
+  requestAnimationFrame(() => {
+    const itemWidth = originalItems.current[0].offsetWidth + 50; // 50 =   gap
+    scroller.scrollLeft = itemWidth * originalItems.current.length;
+  });
 
-      allScrollItems.forEach(item => {
-        const box = item.getBoundingClientRect();
-        const itemCenter = box.left + box.width / 2;
-        const distance = Math.abs(itemCenter - centerX);
-        if (distance < minDistance) {
-          minDistance = distance;
-          closest = item;
-        }
-      });
+  const handleScroll = () => {
+    const itemWidth = originalItems.current[0].offsetWidth + 50; // Adjust for .scroll-container gap
+    const totalOriginal = itemWidth * originalItems.current.length;
 
-      allScrollItems.forEach(item => item.classList.remove('active'));
-      if (closest) closest.classList.add('active');
+    if (scroller.scrollLeft <= 0) {
+      scroller.scrollLeft = totalOriginal;
+    } else if (scroller.scrollLeft >= totalOriginal * 2) {
+      scroller.scrollLeft = totalOriginal;
     }
 
-    scroller.addEventListener('scroll', () => {
-      requestAnimationFrame(updateActiveCard);
+    requestAnimationFrame(updateActiveCard);
+  };
 
-      if (scroller.scrollLeft >= container.scrollWidth / 2) {
-        scroller.scrollLeft = 0;
+  const allScrollItems = container.querySelectorAll('.scroll-item');
+
+  const updateActiveCard = () => {
+    const centerX = scroller.offsetLeft + scroller.offsetWidth / 2;
+    let closest = null;
+    let minDistance = Infinity;
+
+    allScrollItems.forEach(item => {
+      const box = item.getBoundingClientRect();
+      const itemCenter = box.left + box.width / 2;
+      const distance = Math.abs(itemCenter - centerX);
+      if (distance < minDistance) {
+        minDistance = distance;
+        closest = item;
       }
     });
 
-    allScrollItems.forEach(item => {
-      item.addEventListener('click', () => {
-        if (!item.classList.contains('active')) return;
+    allScrollItems.forEach(item => item.classList.remove('active'));
+    if (closest) closest.classList.add('active');
+  };
 
-        const url = item.getAttribute('data-url');
+  scroller.addEventListener('scroll', handleScroll);
+  updateActiveCard();
 
-        // 👉 Compare against the last ORIGINAL item only
-        const lastOriginal = originalItems.current[originalItems.current.length - 1];
-        const isLastOriginal = item === lastOriginal;
-
-        if (isLastOriginal) {
-          scroller.scrollTo({ left: 0, behavior: 'smooth' });
-        } else if (url) {
-          window.location.href = url;
-        }
-      });
-    });
-
-    updateActiveCard();
-  }, []);
-
+  return () => {
+    scroller.removeEventListener('scroll', handleScroll);
+  };
+}, []);
   const scrollByAmount = 300;
 
-  const scrollLeft = () => {
-    if (scrollerRef.current) {
-      scrollerRef.current.scrollBy({ left: -scrollByAmount, behavior: 'smooth' });
-    }
-  };
+const scrollLeft = () => {
+  const scroller = scrollerRef.current;
+  if (!scroller) return;
+  scroller.scrollBy({ left: -scrollByAmount, behavior: 'smooth' });
+};
 
-  const scrollRight = () => {
-    if (scrollerRef.current) {
-      scrollerRef.current.scrollBy({ left: scrollByAmount, behavior: 'smooth' });
-    }
-  };
+const scrollRight = () => {
+  const scroller = scrollerRef.current;
+  if (!scroller) return;
+  scroller.scrollBy({ left: scrollByAmount, behavior: 'smooth' });
+};
+
 
   return (
     <div className="section" id="competence">
       <div className="text">
         <h2>Nos compétences</h2>
-        <p>Une expertise technique complète pour répondre à tous vos défis technologiques</p>
+        <p style={{fontSize:"1.3rem"}}>Une expertise technique complète pour répondre à tous vos défis technologiques</p>
       </div>
 
       <div className="scroller-wrapper">
