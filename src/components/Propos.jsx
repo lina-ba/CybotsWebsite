@@ -26,7 +26,7 @@ function Propos() {
                           <p> Nous repoussons constamment les limites technologiques pour créer des solutions d'avant-garde.</p>
                     </div>
                     <div className="border">
-                          <img className='bimg'src="fiab.png" alt="" />
+                          <img style={{width:"8rem",height:"3.5rem"}} className='bimg'src="fiabilité.png" alt="" />
                           <h3 id="title">Fiabilité</h3>
                           <p> Nos solutions sont conçues pour offrir une sécurité et une performance maximales.</p>
                     </div>
