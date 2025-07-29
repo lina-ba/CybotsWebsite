@@ -1,6 +1,7 @@
 import '../cssFiles/Produits.css'
 import { FaArrowRightLong } from "react-icons/fa6";
 import React, { useRef, useState, useEffect } from 'react';
+import { Link } from 'react-router-dom'; 
 function Produits () {
   // // the creation of the ref for the wrapper
   // const wrapperRef = useRef(null);//useRef() is a React hook that gives you a way to access the real DOM element and then in jsx you link it to an element by adding this on the tag ref={wrapperRef}
@@ -35,15 +36,17 @@ function Produits () {
               <h2>Nos produits</h2>
               <p>Découvrez la gamme de solutions innovantes développées par CYBOTS pour répondre à vos défis technologiques.</p>
             </div>
-            <div className="wrapper"   >
-              <div className="item">
+            <div className="wrapper">
+               
+              <Link to="/produit/verif" className="item" style={{ textDecoration: 'none', color: 'inherit' }}>
                 <img className='verifImg' src="verif.PNG" alt="" /> 
                  <h3>Verif</h3>
-                 <div className='contentP'><br />
-                  <p>Verif est une solution d'authentification intelligente qui permet de vérifier des certificats ou documents officiels de manière instantanée grâce à un QR Code sécurisé.</p> 
-               </div>
+                  <div className='contentP'><br />
+                   <p>Verif est une solution d'authentification intelligente qui permet de vérifier des certificats ou documents officiels de manière instantanée grâce à un QR Code sécurisé.</p> 
+                 </div>
+                </Link>
                 {/* <FaArrowRightLong id="arrow"/>  */}
-              </div>
+             
               <div className="item">à venir</div>
             </div>
             {/* <div className="dots">
