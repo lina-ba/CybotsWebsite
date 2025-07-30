@@ -1,22 +1,22 @@
- 
+
 .navbar{
+    /* position:absolute; */
     position:fixed;
-     
     top:0;
     left:0;
     width:100%;
-    z-index:10;
+    z-index:10000;
     padding:0;
-    background-color:rgba(184, 28, 28, 0);
+    background-color:rgba(0, 0, 0, 0);
     height:65px;
     display: flex;
-    align-items: flex-start; /* Align children to top */
+    align-items: flex-start;    /*Align children to top */
     transition: all 0.3s ease;
 }
 
 .logo {
   top: 0;
-  padding: 1.25rem;
+  padding: 1.25rem;  
   padding-left: 3.125rem;
   width: 9.375rem ;
   height: 5rem;
@@ -43,10 +43,26 @@
 .navbar .menu p {
   transition: all 0.3s ease;
   border-bottom: 0.125rem solid transparent;
-  color: white;
+  color: rgb(194, 194, 194);
+}
+@media (min-width: 1024px) and (max-width:1185px) {
+  #prop{
+    white-space: nowrap;
+  }
 }
 
-.navbar.light .menu p {
+@media (min-width: 64rem) {
+  .menu {
+    gap: 5.625rem;
+    margin-left: 0rem;
+    margin-right: 12.5rem;
+    margin-top: 2.1875rem;
+    font-size: 1.125rem;
+    font-weight: bold;
+  }
+}
+
+/* .navbar.light .menu p {
   color:black;
 }
 
@@ -62,41 +78,100 @@
   border-bottom: 0.125rem solid white;
   font-weight: bold;
   
-}
+} */
 @media   (max-width: 768px){
-  .hamburger{
-    display:block;
-  
-    padding-top: 3rem;  
-    
+  .hamburger {
+    display: block;
+    padding-top: 3rem;
+    padding-left: 1.5rem;
     font-size: 2rem;
     cursor: pointer;
-
+    position: relative;
+    left:55vW;
+    color: rgb(194, 194, 194);
+ 
   }
 
- .menu {
+  /* Hide menu by default on small screens */
+  .menu {
     display: none;
     flex-direction: column;
     position: absolute;
-    top: 4.0625rem;
-    left: 0;
+    top: 3rem; /* below navbar */
+    left: 40vw;
     width: 100%;
-    background-color: white;
+    background-color: rgba(0, 0, 0, 0);  
     padding: 1rem 0;
+    z-index: 10001;
+    font-size: 1rem;
   }
+   
+
+  /* Show menu only if active */
   .menu.active {
     display: flex;
   }
- 
+
+  .menu p {
+    color: white;
+    margin: 0.5rem 0;
+    text-align: center;
+  }
 }
 
-@media (min-width: 64rem) {
-  .menu {
-    gap: 5.625rem;
-    margin-left: 0rem;
-    margin-right: 12.5rem;
-    margin-top: 2.1875rem;
-    font-size: 1.125rem;
-    font-weight: bold;
-  }
+@media   (max-width: 710px){
+    .menu { 
+      left: 42vw;
+    }
+
+}
+
+
+@media   (max-width: 655px){
+    .hamburger {
+       left:50vW;
+    }
+    .menu { 
+      left: 42vw;
+    }
+
+}
+@media   (max-width:580px){
+    .hamburger {
+       left:45vW;
+    }
+     .menu { 
+      left: 39vw;
+    }
+}
+@media   (max-width:535px){
+    .hamburger {
+       left:40vW;
+    }
+}
+@media   (max-width:485px){
+    .hamburger {
+       left:30vW;
+    }
+      .menu { 
+       left : 35vw;
+    }
+
+}
+@media   (max-width:417px){
+    .hamburger {
+       left:20vW;
+
+    }
+}
+@media   (max-width:365px){
+    .hamburger {
+       left:10vW;
+
+    }
+}
+@media   (max-width:325px){
+    .hamburger {
+       left:0;
+    }
 }
