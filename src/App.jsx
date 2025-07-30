@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route ,useLocation } from 'react-router-dom';
 import './App.css'
 import Homepage from './components/Homepage'
 import Propos from './components/Propos'
@@ -13,29 +13,41 @@ import  Footer from './components/Footer'
 import  Verif from './pages/Verif'
  
 
-function App() {
+function AppContent() {
+  const location = useLocation();
+
+  // Hide NavBar on /produit/verif
+  const hideNavBar = location.pathname === '/produit/verif';
+
   return (
-   <Router>
-    
-      <NavBar/>
+    <>
+      {!hideNavBar && <NavBar />}
       <Routes>
-          <Route path="/" element= {
+        <Route
+          path="/"
+          element={
             <>
-          <Homepage/>
-          <Propos/>
-          <Competences/>
-          <Produits/>
-          <Contact/>
-          <Footer/>
-          </>
-          }/>
-        
-         <Route path="/produit/verif" element={<Verif/>}></Route>
-        </Routes>
-  </Router>  
-      
-    
-  )
+              <Homepage />
+              <Propos />
+              <Competences />
+              <Produits />
+              <Contact />
+              <Footer />
+            </>
+          }
+        />
+        <Route path="/produit/verif" element={<Verif />} />
+      </Routes>
+    </>
+  );
 }
 
-export default App
+function App() {
+  return (
+    <Router>
+      <AppContent />
+    </Router>
+  );
+}
+
+export default App;

@@ -1,9 +1,19 @@
 import React from 'react'
 import '../cssFiles/Verif.css'
+import { useNavigate } from 'react-router-dom';
+import { FaArrowLeft } from 'react-icons/fa';
+
 function Verif (){
+  const navigate = useNavigate();
   return (
     <div className="section  lightSection" id="verif"> 
+         
           <div className="containerV">
+              <FaArrowLeft id="arrow"
+                onClick={() => navigate('/')}
+                style={{ cursor: 'pointer', fontSize: '2rem', marginBottom: '1rem' }}
+                title="Retour à l'accueil"
+              />
             <div className="textV">
                    <h1>Verif</h1>
                    <p>Verif est une solution d'authentification intelligente qui permet de vérifier des certificats ou documents officiels de manière instantanée grâce à un QR Code sécurisé.</p>
