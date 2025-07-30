@@ -6,9 +6,18 @@
   max-height: 300vh;
   z-index: 3;
   color:black;
-  padding-bottom: 8rem;
+  /* padding-bottom: rem; */
 }
-
+.containerV{
+    position: relative;
+    BOTTOM:3rem;
+}
+#arrow{
+ position: relative;
+ top:6rem;
+ right:10rem;
+ color:#8BAEFE
+}
 .textV{
     display: flex;
     flex-direction: column;
@@ -20,6 +29,8 @@
 .textV h1{
     font-size: 4rem;
     color: #8BAEFE;
+     position: relative;
+     bottom:5rem
      
  }
 .textV p{
@@ -32,6 +43,8 @@
 .contentVH{
     padding-left:4rem;
     display: flex; 
+    position: relative;
+    bottom:6rem
     
 }
 .contentVH h2{
@@ -125,6 +138,8 @@
  /* usecases section */
 .contentVL {
     padding-left: 5rem;
+    position: relative;
+    bottom: 6rem;
     
 }
 .contentVL h2{
