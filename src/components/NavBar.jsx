@@ -39,7 +39,8 @@ useEffect(() => {
   
   return (
       <div className= 'navbar'>
-      <img className='logo' src={lightMode ? "darkLog.png":"LogoWhite.png"} alt="" />
+      {/* <img className='logo' src={lightMode ? "darkLog.png":"LogoWhite.png"} alt="" /> */}
+      <img className='logo' src=  "LogoWhite.png"  alt="" />
       <div className="hamburger" id="hamburger" onClick={handleMenuToggle}>
            ☰
       </div>

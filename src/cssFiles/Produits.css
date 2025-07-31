@@ -8,10 +8,13 @@
 }
  
 .containerP{
+ 
   display: flex;
   flex-direction:column;
   padding-top: 2rem;
   padding-bottom: 2rem;
+  position: relative;
+  top:3rem;
 }
 .textP{
   display:flex;

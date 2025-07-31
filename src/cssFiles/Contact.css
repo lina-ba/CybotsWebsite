@@ -21,6 +21,7 @@
   text-align: center;
 }
 .textC p{
+  font-size: 1.3rem;
   white-space: wrap;
   padding-left: 2rem;
   padding-right: 2rem;
@@ -48,6 +49,9 @@
 
 
 }
+.inputs textarea {
+  font-size: 0.85rem;
+}
 
 .alignedBoxes input,
 .inputs input,
@@ -59,6 +63,7 @@
   color: white;
   padding: 0.625rem 0.125rem;
   outline: none;
+  padding-bottom: 0;
 }
 /* .icon{
   color:black;
@@ -92,6 +97,7 @@
  
 
 @media (max-width: 500px) {
+ 
   .box {
     width: 90%;                  /* Make the box full width */
     padding: 1.5rem;             /* Give enough inner spacing */

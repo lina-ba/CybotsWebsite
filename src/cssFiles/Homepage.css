@@ -90,6 +90,7 @@ span {
 @media (min-width: 149px) and (max-width: 285px) {
  .containerH{
     padding-top: 10rem;
+ 
   } 
  #future {
   white-space: wrap;
@@ -148,6 +149,7 @@ span {
 
 @media (min-width: 426px) and (max-width: 521px) {
   .containerH{
+ 
      padding-top:10rem;
     
   } 
@@ -179,6 +181,7 @@ span {
 @media (min-width: 522px) and (max-width: 616px) {  
 .containerH{
      padding-top:10rem;
+ 
   }  
  
 
