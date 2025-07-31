@@ -148,7 +148,6 @@ span {
 
 @media (min-width: 426px) and (max-width: 521px) {
   .containerH{
-   
      padding-top:10rem;
     
   } 
@@ -180,7 +179,6 @@ span {
 @media (min-width: 522px) and (max-width: 616px) {  
 .containerH{
      padding-top:10rem;
-    
   }  
  
 
@@ -290,9 +288,30 @@ span {
 
 }
 
+ 
+
+
+@media  (min-height: 600px) and (max-width:700px){
+  
+    #homepage {
+       min-height:70vh;
+    }
+  
+   .containerH{
+      padding-top:8rem ;
+  } 
+   .wave {
+     top: 9rem;  
+  }
+   #decbtn{
+      margin-top: 0 ;  
+    
+  }  
 
 
 
+}
+  
 
 @media  (min-height: 600px) and (max-width:700px){
   

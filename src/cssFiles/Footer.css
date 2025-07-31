@@ -30,7 +30,7 @@
 #cybotDesc{
   width:70%;
 }
- 
+
 
 .Desc{
   flex: 1 0 auto;        
@@ -62,7 +62,7 @@
 }
 
 .lowContainer p {
-  font-size: 1rem;
+  font-size: 0.8rem;
   color:#ffffff85;
 } 
 
@@ -70,43 +70,84 @@
   #navg {
     line-height: 1.2rem;
     padding-top: 1rem;
-     
+    
   }
  
 }
- 
-/* 
- @media (max-width:768px){
-  
-  .highContainer{
+
+@media (max-width:768px){
+  .highContainer,  .lowContainer{
+    display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+    padding-left: 0rem;
+  }
+  .Desc{
     text-align: center;
-    row-gap: 1rem; 
+  }
+  #cybotDesc{
+      width:100%;
+   }
+   .lowContainer{
+     white-space: nowrap;
+     padding: 1rem;
+   }
+ 
+}
+@media (min-width:885px) and (max-width:885px){
+  
+   #navg{
+     padding-bottom: 1.8rem;
+   }
+}
+@media (max-width:1040px){
+  
+   #navg{
+     margin-bottom: 1rem;
+   }
+}
+@media (max-width:1180px){
+  
+  .cybot{
+    padding-bottom: 2.3rem;
+
+  }
+  
+}
+@media (max-width:1250px){
+  
+  .cybot{
+    padding-top: 1rem;
+
+  }
+  
+}
+@media (min-width:1400px){
+  
+    #navg{
+    margin-left:7rem;
+   }
+  
+}
+@media (min-width:1600px){
+  #footer{
+    padding-left: 3rem;
+  }
+ 
+   .writing{
+    padding-right: 8rem;
+   }
    
-  }
-  #logo{
-    margin-right: 0;
-    margin-bottom: 1rem;
-  }
-    .Desc {
-    width: 80%;  
-  }
-   #cybotDesc {
-    width: 100%;
-  }
-  low container 
+   #navg{
+    margin-left:7rem;
+   }
+ 
+  .cybot{
+    padding-bottom: 1.2rem;
 
-  .lowContainer {
-    flex-direction: column;
-    text-align: center;
-    padding-left: 1rem;
-    padding-right: 1rem;
   }
 
-  .writing {
-    margin-left: 0;
-    gap: 1rem;
-    flex-direction: column;
-  }
-}  */
+}
+ 
+ 
