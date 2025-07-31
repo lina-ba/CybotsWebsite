@@ -64,26 +64,28 @@ function Verif (){
           <div className='contentVL'>
             <h2>Cas d'usage </h2>
             <br />
-            <div className='usecases'>
-              <div className="case1">
-                <img  className="imgU"  src="/diplome.png" alt="" />
-                <p>Diplômes et certificats académiques</p>
-              </div>
+             
+              <div className='usecases'  >
+                <div className="case1">
+                  <img  className="imgU"  src="/diplome.png" alt="" />
+                  <p>Diplômes et certificats académiques</p>
+                </div>
 
-              <div className="case2">
-                <img className="imgUX" src="/doc.png" alt="" />
-                <p>Documents administratifs officiels</p>
+                <div className="case2">
+                  <img className="imgUX" src="/doc.png" alt="" />
+                  <p>Documents administratifs officiels</p>
+                </div>
               </div>
-            </div>
-            <div className='usecases'>
-              <div className="case3">
-               <img className="imgU" src="/form.png" alt="" />
-               <p>Certificats de formation professionnelle</p>
-              </div> 
-              <div className="case4">
-               <img className="imgUY" src="/attestation.png" alt="" />
-               <p>Attestations et qualifications</p></div>
-            </div>
+              <div className='usecases'  >
+                <div className="case3">
+                <img className="imgU" src="/form.png" alt="" />
+                <p>Certificats de formation professionnelle</p>
+                </div> 
+                <div className="case4">
+                <img className="imgUY" src="/attestation.png" alt="" />
+                <p>Attestations et qualifications</p></div>
+              </div>
+           
           </div>
          
     </div>
