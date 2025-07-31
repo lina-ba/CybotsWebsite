@@ -4,7 +4,7 @@
   background-position: center;
   width: 100vw;
   min-height: 30vh;
-  padding-bottom: 3.125rem;
+  padding-bottom: 0rem;
 }
 
 #logo{
@@ -93,6 +93,7 @@
      white-space: nowrap;
      padding: 1rem;
    }
+  
  
 }
 @media (min-width:885px) and (max-width:885px){

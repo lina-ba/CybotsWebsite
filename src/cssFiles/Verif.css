@@ -149,8 +149,9 @@
 }
 .usecases  {
    display: flex;
-   gap:20rem;
+   gap:15rem;
    padding-left: 2rem;
+   margin-left: 4rem;
    
 }
 .usecases p{
@@ -160,6 +161,8 @@
     /* width: 70%; */
     
 }
+ 
+ 
 .case1,.case2,.case3,.case4{
     display:flex;  
 }
@@ -270,6 +273,7 @@
 }
 .usecases  {
    gap:12rem;
+  margin-left: 0rem;
 }
 .usecases p{
     font-size: 1.1rem; 
