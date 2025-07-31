@@ -90,7 +90,7 @@ span {
 @media (min-width: 149px) and (max-width: 285px) {
  .containerH{
     padding-top: 10rem;
-    color:rgb(0, 109, 128);
+    
   } 
  #future {
   white-space: wrap;
@@ -149,7 +149,7 @@ span {
 
 @media (min-width: 426px) and (max-width: 521px) {
   .containerH{
-     color:purple;
+   
      padding-top:10rem;
     
   } 
@@ -181,7 +181,7 @@ span {
 @media (min-width: 522px) and (max-width: 616px) {  
 .containerH{
      padding-top:10rem;
-     color:brown;
+     
   }  
  
 
@@ -210,7 +210,7 @@ span {
 @media (min-width: 616px) and (max-width: 768px) {
   .containerH{
     padding-top:10rem;
-    color:pink;
+    
   }  
  
 

@@ -11,8 +11,9 @@ import  Produits from './components/Produits'
 import  Contact from './components/Contact'
 import  Footer from './components/Footer'
 import  Verif from './pages/Verif'
+import Chatbot from './components/Chatbot' 
  
-
+// useLocation() hook can only be used inside components that are children of <Router>.
 function AppContent() {
   const location = useLocation();
 
@@ -21,12 +22,14 @@ function AppContent() {
 
   return (
     <>
-      {!hideNavBar && <NavBar />}
+      {!hideNavBar && <NavBar />} 
+       <Chatbot /> 
       <Routes>
         <Route
           path="/"
           element={
             <>
+             
               <Homepage />
               <Propos />
               <Competences />
