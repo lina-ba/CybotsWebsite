@@ -6,6 +6,7 @@
   min-height: 100vh;
   position: relative;
   overflow: hidden;
+ 
 }
 
  
@@ -89,7 +90,7 @@ span {
 @media (min-width: 149px) and (max-width: 285px) {
  .containerH{
     padding-top: 10rem;
-    
+ 
   } 
  #future {
   white-space: wrap;
@@ -148,7 +149,7 @@ span {
 
 @media (min-width: 426px) and (max-width: 521px) {
   .containerH{
-   
+ 
      padding-top:10rem;
     
   } 
@@ -180,7 +181,7 @@ span {
 @media (min-width: 522px) and (max-width: 616px) {  
 .containerH{
      padding-top:10rem;
-     
+ 
   }  
  
 
@@ -209,7 +210,7 @@ span {
 @media (min-width: 616px) and (max-width: 768px) {
   .containerH{
     padding-top:10rem;
-    
+ 
   }  
  
 
@@ -258,7 +259,7 @@ span {
       
     }
   .containerH{
-    padding-top:3rem;
+    padding-top:1rem;
       
   }
     #text {
@@ -266,7 +267,7 @@ span {
     width:40vw;
   }
   .wave {
-     top: 6rem;  
+     top: 3rem;  
   }
   #decbtn{
       margin-top: 3rem ;  
@@ -290,9 +291,30 @@ span {
 
 }
 
+ 
+
+
+@media  (min-height: 600px) and (max-width:700px){
+  
+    #homepage {
+       min-height:70vh;
+    }
+  
+   .containerH{
+      padding-top:8rem ;
+  } 
+   .wave {
+     top: 9rem;  
+  }
+   #decbtn{
+      margin-top: 0 ;  
+    
+  }  
 
 
 
+}
+  
 
 @media  (min-height: 600px) and (max-width:700px){
   

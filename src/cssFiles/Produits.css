@@ -8,8 +8,13 @@
 }
  
 .containerP{
+ 
   display: flex;
-  flex-direction:column
+  flex-direction:column;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  position: relative;
+  top:3rem;
 }
 .textP{
   display:flex;
@@ -40,7 +45,7 @@
   flex-wrap: nowrap;
   scroll-snap-type: x mandatory;  
   padding: 1rem;
-  gap: 2rem; 
+  gap: 4rem; 
  
  
    
@@ -223,35 +228,21 @@
   }
 }
 @media (max-width: 410px) {
-  .wrapper{padding: 0}
+  .wrapper{
+    padding: 0 2rem;
+    position: relative;
+    right:0.5rem;
+    /* overflow-x: auto;
+    scroll-snap-type: x mandatory; */
+  } 
+
   .wrapper .item {
-    width: 15rem;               
-    height: 30rem;}
+    width: 17rem;               
+    height: 30rem;
+     
+  }
 
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

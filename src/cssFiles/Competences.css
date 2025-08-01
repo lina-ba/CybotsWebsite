@@ -14,7 +14,9 @@
   padding: 20px;
  
 }
-
+.text p{
+  text-align: center;
+}
 .text {
   display: flex;
   flex-direction: column;
