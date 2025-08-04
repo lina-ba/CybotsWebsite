@@ -10,8 +10,8 @@ function Contact() {
     <div className='section' id="contact">
     
         <div className='textC'>
-          <h2>Contactez-nous</h2>
-          <p>Prêt à transformer vos idées en solutions technologiques innovantes ?  </p>
+          <h2 style={{color:"white"}}>Contactez-nous</h2>
+          <p style={{color:"white"}}>Prêt à transformer vos idées en solutions technologiques innovantes ?  </p>
         </div> 
 
         <div className='container'>
