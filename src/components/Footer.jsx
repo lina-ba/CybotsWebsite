@@ -4,13 +4,13 @@ import '../App.css'
 function Footer () {
   return (
      < footer className="section" id="footer" >
-        <div className='highContainer'>
+        <div className='highContainer' style={{color:"white"}}>
             <img id='logo' src="grayLogo.png" alt="" /> 
             <div className="Desc cybot">
               <h2>CYBOTS</h2>
               <p id="cybotDesc">Solutions technologiques innovantes combinant IA, blockchain et développement web moderne pour transformer votre business.</p>
             </div>
-            <div className="Desc" id="navg">
+            <div className="Desc" id="navg" >
                 <h2 >Navigation</h2>
                 <p>Acceuil</p>
                 <p>À propos</p>

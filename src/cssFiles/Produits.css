@@ -205,7 +205,8 @@
     scroll-snap-type: x mandatory;
     overflow-x: auto;
     scrollbar-width: none;  
-    -ms-overflow-style: none;  
+    -ms-overflow-style: none; 
+    margin-bottom: 2rem; 
   }
   
   .wrapper .item {

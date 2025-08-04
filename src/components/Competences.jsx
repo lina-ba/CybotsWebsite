@@ -93,8 +93,8 @@ const scrollRight = () => {
   return (
     <div className="section" id="competence">
       <div className="text">
-        <h2>Nos compétences</h2>
-        <p style={{fontSize:"1.3rem"}}>Une expertise technique complète pour répondre à tous vos défis technologiques</p>
+        <h2 style={{color:"white"}}>Nos compétences</h2>
+        <p style={{fontSize:"1.3rem", color:"white"}}>Une expertise technique complète pour répondre à tous vos défis technologiques</p>
       </div>
 
       <div className="scroller-wrapper">
