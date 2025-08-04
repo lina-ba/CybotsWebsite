@@ -94,7 +94,15 @@
   padding-left: 1rem;
 }
 
- 
+ @media (max-width: 370px) {
+  #link{
+    padding-left: 0.3rem;
+  }
+  #Lo{
+    padding-left: 0.3rem;
+  }
+  #loc{padding-left: 0.4rem;}
+ }
 
 @media (max-width: 500px) {
  

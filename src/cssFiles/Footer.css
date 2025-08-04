@@ -44,21 +44,22 @@
 
 
 .lowContainer{
-  padding-top: 1rem;
+  /* padding-top: 1rem; */
   border-top:0.0625rem solid #ccc;
   padding-left: 2rem;
   padding-right: 10rem;
   display: flex;
   justify-content: space-between; /* Spread content: left text + right links */
   align-items: center;
-   
   border-top: 0.0625rem solid #ccc;
+
   flex-wrap: wrap; /* Allow wrapping if space is tight */
-  
 }
+
 .writing {
   display: flex;
   gap: 2rem;
+  
 }
 
 .lowContainer p {
@@ -96,12 +97,12 @@
   
  
 }
-@media (min-width:885px) and (max-width:885px){
+@media (min-width:848px) and (max-width:885px){
   
    #navg{
      padding-bottom: 1.8rem;
    }
-}
+} 
 @media (max-width:1040px){
   
    #navg{
@@ -129,6 +130,15 @@
     #navg{
     margin-left:7rem;
    }
+ .lowContainer{
+    position: relative;
+    right:3rem;
+    padding-left: 6rem;
+    /* width:100vw; */
+    
+ }
+ 
+    
   
 }
 @media (min-width:1600px){
@@ -136,9 +146,6 @@
     padding-left: 3rem;
   }
  
-   .writing{
-    padding-right: 8rem;
-   }
    
    #navg{
     margin-left:7rem;
@@ -148,7 +155,11 @@
     padding-bottom: 1.2rem;
 
   }
+}
+@media (min-width:1800px){
+  .writing{
+    padding-right: 4rem;
+   }
 
 }
- 
  
