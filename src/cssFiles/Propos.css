@@ -185,6 +185,9 @@
     font-size: 0.9rem;
     
   }
+ .text2 p{
+  width:90vw;
+ }
   .block1 img {
     width: 9.5rem;
     height:11rem;
@@ -241,12 +244,19 @@
 @media (max-width: 460px) {
  .block1 img {
     padding-left: 5rem;
-   
   }
+
 }
 @media (max-width: 420px) {
  .block1 img {
     padding-left: 4rem;
+  }
+  .text2 p{
+    width:80vw;
+  }
+  .text2{
+    position: relative;
+    top:2.5rem;
   }
 }
 @media (max-width: 400px) {
