@@ -16,7 +16,7 @@ function Contact() {
 
         <div className='container'>
             <div className='box'>
-              <h2 style={{ textAlign: "center", fontWeight: '400', fontSize:'2rem' }}>Information de contact</h2>
+              <h2 style={{ textAlign: "center", fontWeight: '400', fontSize:'1.3rem' }}>Information de contact</h2>
               
                 <div className="contact-item">
                   <img className="icons" src="email.png" alt="" />
@@ -54,7 +54,7 @@ function Contact() {
                   <div className='text-group'> 
                    
                     <p id="Lo" style={{ fontSize:'1.7rem' }}>Localisation</p>
-                    <p   style={{ fontSize:'1.2rem', paddingRight:'1rem' }}>Hammam sousse,sousse</p>
+                    <p id="loc"  style={{ fontSize:'1.2rem', paddingRight:'1rem' }}>Hammam sousse,sousse</p>
                   </div>
               </div>
         

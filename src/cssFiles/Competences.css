@@ -132,6 +132,30 @@
 }
 
 
+
+
+@media (max-width: 530px) {
+  .text h2{
+    white-space: nowrap;
+  }
+}
+@media (max-width: 530px) {
+  .text {
+    position: relative;
+    top:1rem;
+
+  }
+  .text p{
+    width:90vw;
+  }
+  .scroller-wrapper{
+    position: relative;
+    top:1rem;
+    
+  }
+  
+}
+
 @media (max-width: 768px) {
   .scroller {
  
@@ -191,6 +215,10 @@
  
   .scroller-wrapper{
     padding-top: 2rem;
+  }
+  .text{
+    position: relative;
+    top:2rem;
   }
 
 
