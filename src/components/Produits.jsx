@@ -43,7 +43,8 @@ function Produits () {
                  <h3>Verif</h3>
                   <div className='contentP'><br />
                    <p>Verif est une solution d'authentification intelligente qui permet de vérifier des certificats ou documents officiels de manière instantanée grâce à un QR Code sécurisé.</p> 
-                 </div>
+                  <img id="arrowV" src="arrow.png" alt="" />
+                  </div>
                 </Link>
                 {/* <FaArrowRightLong id="arrow"/>  */}
              
