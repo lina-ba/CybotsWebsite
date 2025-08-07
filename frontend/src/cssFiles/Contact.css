@@ -324,6 +324,9 @@
     font-weight: lighter;
     margin-left: 2%;
   }
+  .boxContent{
+    padding-top: 2rem;
+  }
 }
 
 

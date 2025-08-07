@@ -104,28 +104,28 @@ const scrollRight = () => {
 
         <div className="scroller" ref={scrollerRef}>
           <div className="scroll-container" ref={containerRef}>
-            <div className="scroll-item" data-url="#1">
+            <div className="scroll-item" id="blockchain" data-url="#1">
               <div className="scrollerContent">
                 <img id="webImg" src="blockchain.png" alt="Blockchain" />
                 <p id="Title">Blockchain</p>
                 <p id="Descrp">Développement de solutions décentralisées et systèmes d'authentification sécurisés</p>
               </div>
             </div>
-            <div className="scroll-item" data-url="#2">
+            <div className="scroll-item" id="ai" data-url="#2">
               <div className="scrollerContent">
                 <img id="webImg" src="AI.png" alt="IA" />
                 <p id="Title">Intelligence Artificielle</p>
                 <p id="Descrp">Solutions IA personnalisées, machine learning et traitement de données avancé</p>
               </div>
             </div>
-            <div className="scroll-item" data-url="#3">
+            <div className="scroll-item" id="robotique" data-url="#3">
               <div className="scrollerContent">
                 <img id="webImg" src="Robo.png" alt="Robotique" />
                 <p id="Title">Intégration Robotique</p>
                 <p id="Descrp">Systèmes automatisés et intégration de solutions robotiques intelligentes</p>
               </div>
             </div>
-            <div className="scroll-item" data-url="#4">
+            <div className="scroll-item" id="web"  data-url="#4">
               <div className="scrollerContent">
                 <img id="webImg" src="web.png" alt="Web" />
                 <p id="Title">Développement Web (MERN Stack)</p>

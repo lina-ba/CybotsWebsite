@@ -12,18 +12,19 @@ function Footer () {
             </div>
             <div className="Desc" id="navg" >
                 <h2 >Navigation</h2>
-                <p>Acceuil</p>
-                <p>À propos</p>
-                <p>Compétences</p>
-                <p>Produit</p>
-                <p>Contact</p>
+                {/* <p>Acceuil</p> */}
+                <p onClick={()=> document.getElementById('homepage').scrollIntoView({behavior:'smooth'})}>Acceuil</p> 
+                <p onClick={()=>document.getElementById('propos').scrollIntoView({behavior:'smooth'})}>À propos</p>   
+                <p  onClick={()=>document.getElementById("competence").scrollIntoView({behavior:"smooth"})}>Compétences</p>
+                <p  onClick={()=>document.getElementById("produits").scrollIntoView({behavior:"smooth"})}>Produit</p> 
+                <p  onClick={()=>document.getElementById("contact").scrollIntoView({behavior:"smooth"})} >Contact </p>
             </div>
             <div className="Desc" id="serv">
                 <h2>Services</h2>
-                <p>Développement Web</p>
-                <p>Intelligence Artificielle</p>
-                <p>Blockchain</p>
-                <p>Intégration Robotique</p>
+                <p onClick={()=>document.getElementById("competence").scrollIntoView({behavior:"smooth"})}>Développement Web</p>
+                <p onClick={()=>document.getElementById("competence").scrollIntoView({behavior:"smooth"})}>Intelligence Artificielle</p>
+                <p onClick={()=>document.getElementById("competence").scrollIntoView({behavior:"smooth"})}>Blockchain</p>
+                <p onClick={()=>document.getElementById("competence").scrollIntoView({behavior:"smooth"})}>Intégration Robotique</p>
             </div>
         </div>
         <div className='lowContainer'>

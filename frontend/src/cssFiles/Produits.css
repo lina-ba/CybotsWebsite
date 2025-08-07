@@ -46,7 +46,7 @@
   scroll-snap-type: x mandatory;  
   padding: 1rem;
   gap: 4rem; 
- 
+   padding-bottom: 2rem;
  
    
 }
@@ -102,9 +102,10 @@
 }
  
  
-#arrow{
-  padding-left:14rem;
-  padding-top:0rem;
+#arrowV{
+   width:1rem;
+   position: relative;
+   left:15rem;
 }
 
  
@@ -148,7 +149,7 @@
     flex-wrap: nowrap;
     gap:1rem;
     margin-left: 2rem;
-    
+    margin-bottom: 1rem;
 
   
   }
@@ -180,6 +181,16 @@
   .contentP p {
     font-size: 0.7rem;
   }
+   #arrowV{
+   left:11rem;
+   top:1rem
+}
+}
+@media (max-width: 660px) {
+ #arrowV{
+    display: none;
+}
+  
 }
 /* 
  movhklaaaaaaaaaa */
@@ -287,6 +298,11 @@
     margin-top: 6.5rem;
     padding-right: 2rem;
   }
+  #arrowV{
+   left:13rem;
+   top:3rem
+}
+
 }
 
  
@@ -321,11 +337,18 @@
     margin-top: 7rem;
     padding-right: 3rem;
   }
+  #arrowV{
+   left:15rem;
+   top:3rem
+}
 }
 @media (min-width: 1500px) {
   .wrapper{
     justify-content: center;
     align-items: center;
+  }
+  .arrowV{
+    display: none;
   }
 
 }
