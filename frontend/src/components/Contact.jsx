@@ -109,28 +109,28 @@ function Contact() {
           <div className='alignedBoxes'>
             <div>
               <label>Prénom</label>
-              <input type="text" name="prenom" placeholder="Votre prénom" onChange={handleChange} value={formData.prenom} />
+              <input type="text" name="prenom" required placeholder="Votre prénom" onChange={handleChange} value={formData.prenom} />
             </div>
             <div>
               <label>Nom</label>
-              <input type="text" name="nom" placeholder="Votre nom" onChange={handleChange} value={formData.nom}/>
+              <input type="text" name="nom" required placeholder="Votre nom" onChange={handleChange} value={formData.nom}/>
             </div>
           </div>
 
           <div className='alignedBoxes'>
             <div>
               <label>Email</label>
-              <input type="email" name="email" placeholder="Votre email" onChange={handleChange} value={formData.email}/>
+              <input type="email" name="email" required placeholder="Votre email" onChange={handleChange} value={formData.email}/>
             </div>
             <div>
               <label>Sujet</label>
-              <input type="text" name="sujet" placeholder="Le sujet" onChange={handleChange} value={formData.sujet}/>
+              <input type="text" name="sujet" required placeholder="Le sujet" onChange={handleChange} value={formData.sujet}/>
             </div>
           </div>
 
           <div>
             <label>Message</label><br />
-            <textarea name="message" placeholder="Écrivez votre message" onChange={handleChange} value={formData.message}/>
+            <textarea name="message" required placeholder="Écrivez votre message" onChange={handleChange} value={formData.message}/>
           </div>
 
           <button id="msgbtn" type="submit">Envoyer le message</button>
