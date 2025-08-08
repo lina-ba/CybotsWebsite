@@ -6,7 +6,10 @@
   min-height: 30vh;
   padding-bottom: 0rem;
 }
-
+#footer p{
+  cursor: default;
+  
+}
 #logo{
    width: 7rem;
    height:10rem;
@@ -66,6 +69,22 @@
   font-size: 0.8rem;
   color:#ffffff85;
 } 
+#navg p,#serv p{
+  user-select: none;
+  cursor: pointer;
+}
+#navg p:hover{
+  color: #e8ce5a;
+  
+}
+#serv p:hover{
+  color: #e8ce5a;
+  
+}
+.Desc h2{
+   user-select: none;
+}
+
 
 @media (min-width:768px){
   #navg {

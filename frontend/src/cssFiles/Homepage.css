@@ -20,12 +20,15 @@
   
 }
 
+
 #waveImg {
   width: 100%;
   height: auto;
   display: block;
 }
-
+.content h1 {
+   user-select: none;
+}
 .content {
   position: relative;
   display: flex;
@@ -90,7 +93,7 @@ span {
 @media (min-width: 149px) and (max-width: 285px) {
  .containerH{
     padding-top: 10rem;
- 
+
   } 
  #future {
   white-space: wrap;
@@ -110,8 +113,10 @@ span {
   .wave {
      
      top: 13rem;  
-     
-
+    
+  }
+  .content  #future {
+    white-space: nowrap; 
   }
   #decbtn{
     width: 6.375rem;  

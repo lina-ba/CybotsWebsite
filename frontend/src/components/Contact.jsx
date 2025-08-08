@@ -62,14 +62,14 @@ function Contact() {
 
         <div className='container'>
             <div className='box'>
-              <h2 style={{ textAlign: "center", fontWeight: '400', fontSize:'1.3rem' }}>Information de contact</h2>
-              
+                <h2 style={{ textAlign: "center", fontWeight: '400'  }}>Information de contact</h2>
+              <div className='con'>
                 <div className="contact-item">
                   <img className="icons" src="email.png" alt="" />
                   {/* <TfiEmail className="iconB"/> */}
                   <div className='text-group'>
                     <p  id="E" style={{ fontSize:'1.7rem' }}>Email </p>
-                    <p  id="cont" style={{ fontSize:'1.2rem' }}>contact@cybots.com</p>
+                    <p  id="cont" style={{ fontSize:'1.2rem' }}>cybotstunisia@gmail.com</p>
                   </div>
                 </div>
                  <br /> 
@@ -78,7 +78,7 @@ function Contact() {
                   <img className='icons2' src="phone.png" alt="" />
                   <div className='text-group'>
                     <p id="T"  style={{ fontSize:'1.7rem' }}>Telephone </p>
-                    <p id="telph" style={{ fontSize:'1.2rem'  }}>23232323</p>
+                    <p id="telph" style={{ fontSize:'1.2rem'  }}>+21627364352</p>
                   </div>
                 </div>
                  <br />
@@ -103,7 +103,7 @@ function Contact() {
                     <p id="loc"  style={{ fontSize:'1.2rem', paddingRight:'1rem' }}>Hammam sousse,sousse</p>
                   </div>
               </div>
-        
+           </div>
             </div>
         <form className="inputs" onSubmit={handleSubmit}>
           <div className='alignedBoxes'>
