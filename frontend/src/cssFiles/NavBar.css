@@ -13,7 +13,8 @@
     align-items: flex-start;    /*Align children to top */
     transition: all 0.3s ease;
     padding-bottom: 0.5rem;
-   
+    user-select: none;
+      
 }
 
 .logo {
@@ -24,7 +25,7 @@
   height: 4.3rem;
   position: relative;
   left:4rem;
-  
+ 
   
 }
 
@@ -45,13 +46,23 @@
   display: none;
   font-size: 2rem;
   cursor: pointer;
-  user-select: none;
+ 
 }
 .navbar .menu p {
   transition: all 0.3s ease;
   border-bottom: 0.125rem solid transparent;
   color: white;
+   
+  user-select: none;
+  cursor: pointer;
+
 }
+
+
+.menu p:hover{
+  color:#fde36d;
+}
+
 @media (min-width: 768px) and (max-width:1024px) {
     .menu{
       position: relative;

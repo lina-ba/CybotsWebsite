@@ -3,7 +3,7 @@
   background-size: cover;
   background-position: center;
   width: 100vw;
-  max-height: 300vh;
+  max-height: 500vh;
   z-index: 3;
   color:black;
   /* padding-bottom: rem; */
@@ -13,10 +13,11 @@
     BOTTOM:3rem;
 }
 #arrow{
- position: relative;
- top:6rem;
- right:10rem;
- color:#8BAEFE
+ position: absolute;
+ top:7rem;
+ left:6rem;
+ color:#8BAEFE;
+ z-index: 10;
 }
 .textV{
     display: flex;
@@ -30,7 +31,7 @@
     font-size: 4rem;
     color: #8BAEFE;
      position: relative;
-     bottom:5rem
+     bottom:2rem
      
  }
 .textV p{
@@ -38,13 +39,13 @@
     text-align: center;
     font-size: 1.6rem;
     position: absolute;
-    top:11rem; 
+    top:9rem; 
 }
 .contentVH{
     padding-left:4rem;
     display: flex; 
     position: relative;
-    bottom:6rem
+    bottom:5rem
     
 }
 .contentVH h2{
@@ -395,6 +396,9 @@
     width:100%;  
     margin-right: 7rem;
 }
+ #arrow{
+    top:6rem;
+ }
 .element h3{
     font-size:1.2rem;
 }
@@ -498,7 +502,9 @@
     padding-left: 0;
     
 }
- 
+ #arrow{
+    top:6rem;
+ }
 .element{
     display: flex;
     flex-direction: column;
@@ -576,6 +582,15 @@
 }  
 
 }
+ @media (max-width:350px){
+    #arrow{
+        left:2rem;
+    }
+    .textV p{
+     margin: 0;
+
+    }
+ }
 
  @media (max-width:260px){
     .case1,.case2,.case3,.case4{
@@ -588,6 +603,10 @@
     .textV p{
     font-size: 0.6rem; 
  } 
+  #arrow{
+        left:0.2rem;
+    }
+   
 
  }
 

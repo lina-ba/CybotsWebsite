@@ -46,12 +46,20 @@
   border-radius: 0.9375rem;
   box-shadow: 0 0.25rem 0.5rem rgba(227, 223, 223, 0.24);
   /* flex: 1; */
-
-
 }
-.inputs textarea {
+
+
+
+.inputs textarea::placeholder{
+    font-size: 0.8rem;
+    font-family: 'Lato', sans-serif;
+}
+
+
+
+/* .inputs textarea {
   font-size: 0.85rem;
-}
+} */
 
 .alignedBoxes input,
 .inputs input,
@@ -94,15 +102,37 @@
   padding-left: 1rem;
 }
 
+ 
+
+
+
  @media (max-width: 370px) {
-  #link{
-    padding-left: 0.3rem;
-  }
+ 
   #Lo{
     padding-left: 0.3rem;
   }
   #loc{padding-left: 0.4rem;}
+  #L{
+    padding-right: 0.3rem;
+  }
  }
+ 
+
+ @media (max-width: 350px) {
+  .text-group #loc{
+      display:none;
+
+ }
+  .text-group #link{
+    display:none;
+  
+ }
+ }
+
+
+
+
+
 
 @media (max-width: 500px) {
  
@@ -159,7 +189,7 @@
   
 
 }
- 
+
  
 /* small screen */
 @media   (max-width: 1024px) {
@@ -169,12 +199,18 @@
     gap: 0.625rem;
    
   }
+
+ 
+ 
   .box .text-group p{
     font-size:1.1rem;
     white-space: normal;
   }
+   .text-group #T {
+    padding-right:9rem;   
+  }
   .text-group #E {
-    padding-right:7rem;   
+    padding-right:9rem;   
   }
   .text-group #L {
     padding-right:9rem;   
@@ -183,10 +219,12 @@
     padding-right:5rem;   
   }
   .text-group #telph{
-   padding-right: 2rem;
-  
-
+   padding-right: 9rem;
   }
+  .inputs textarea::placeholder{
+    font-size: 0.75rem;
+     
+}
   input {
     width: 6.25rem;
   }
@@ -258,6 +296,15 @@
     padding: 2.5rem 5.75rem;
     align-items: stretch;
   }
+  .con{
+   position: relative;
+   top:2.5rem;
+   }
+  .text-group #telph{
+    
+   position: relative;
+   left:0.15rem
+}
 
   .box {
     position: static;
@@ -326,6 +373,12 @@
   }
   .boxContent{
     padding-top: 2rem;
+  }
+   .box h2{
+    font-size: 1.5rem;
+   }
+  .text-group #cont {
+    padding-left:0.1rem;   
   }
 }
 
